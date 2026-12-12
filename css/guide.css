@@ -1,0 +1,99 @@
+/* Guide layout and sketched screens. Colors and type come from design.css. */
+.g-head, .prose, .g-sec, .g-foot { max-width: var(--measure); margin-inline: auto; }
+.g-head { padding-top: var(--s-12); }
+.kicker { font-family: var(--font-display); font-size: var(--t-xs); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 var(--s-2); }
+.kicker a { color: var(--ink-2); text-decoration: none; }
+.g-head h1 { font-family: var(--font-display); font-weight: 800; font-size: var(--t-hero); line-height: 1.05; letter-spacing: -0.01em; margin: 0 0 var(--s-4); }
+.dek { font-size: var(--t-lg); line-height: 1.4; color: var(--ink-2); margin: 0 0 var(--s-4); }
+.meta { font-family: var(--font-display); font-size: var(--t-sm); color: var(--ink-2); margin: 0; }
+.draft { font-family: var(--font-display); font-size: var(--t-sm); background: var(--surface); border-left: 3px solid var(--accent); padding: var(--s-2) var(--s-3); margin: var(--s-4) 0 0; }
+.g-sec { font-family: var(--font-display); font-weight: 800; font-size: var(--t-xl); line-height: 1.15; margin-top: var(--s-16); margin-bottom: var(--s-4); }
+.prose p, .prose li { margin: 0 0 var(--s-4); }
+.prose ul { padding-left: 1.2rem; }
+code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.88em; background: var(--surface); border: 1px solid var(--grid); border-radius: 3px; padding: 0 0.25em; }
+.g-foot { margin-top: var(--s-16); margin-bottom: var(--s-12); padding-top: var(--s-4); border-top: 1px solid var(--rule); font-family: var(--font-display); font-size: var(--t-sm); color: var(--ink-2); }
+
+/* Scrolling section: steps on the left, the screen sticks on the right */
+.g-scrolly { max-width: var(--wide); margin: var(--s-8) auto var(--s-12); display: grid; grid-template-columns: minmax(0, 22rem) minmax(0, 1fr); gap: var(--s-8); align-items: start; }
+.g-screen { grid-column: 2; grid-row: 1; position: sticky; top: max(var(--s-6), calc(50vh - 15rem)); }
+.g-steps { grid-column: 1; grid-row: 1; list-style: none; margin: 0; padding: 20vh 0 30vh; }
+.g-step { position: relative; margin: 0 0 45vh; padding: var(--s-4) var(--s-4) var(--s-4) var(--s-8); border: 1px solid var(--rule); border-left: 3px solid var(--rule); border-radius: var(--radius); background: var(--bg); transition: border-color 200ms ease; }
+.g-step:last-child { margin-bottom: 0; }
+.g-step.is-active { border-left-color: var(--accent); }
+.g-step p { margin: 0 0 var(--s-3); }
+.g-step p:last-child, .g-step ul:last-child { margin-bottom: 0; }
+.g-step ul { padding-left: 1.1rem; margin: 0 0 var(--s-3); }
+.g-step .num { position: absolute; left: var(--s-2); top: var(--s-4); font-family: var(--font-display); font-weight: 800; font-size: var(--t-sm); color: var(--muted); }
+.g-step.is-active .num { color: var(--accent); }
+.g-step .do { font-family: var(--font-display); font-weight: 600; }
+.inline-screen { display: none; }
+
+.screen { border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; background: var(--bg); box-shadow: 0 2px 14px rgba(0, 0, 0, 0.08); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-size: 14px; line-height: 1.45; color: var(--ink); }
+.chrome { display: flex; align-items: center; gap: 10px; padding: 8px 12px; background: var(--surface); border-bottom: 1px solid var(--rule); }
+.dots { display: inline-flex; gap: 5px; flex: none; }
+.dots i { width: 10px; height: 10px; border-radius: 50%; background: var(--context); display: block; }
+.url { flex: 1; min-width: 0; padding: 3px 10px; border-radius: 6px; background: var(--bg); border: 1px solid var(--grid); color: var(--ink-2); font-size: 12.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ttl { flex: 1; text-align: center; color: var(--ink-2); font-size: 12.5px; }
+.page { padding: 18px 20px 22px; min-height: 16rem; }
+.ui { margin: 0 0 10px; }
+.ui-h { font-weight: 600; font-size: 18px; margin-bottom: 14px; }
+.ui-small { font-size: 12.5px; color: var(--ink-2); }
+.ui-input .lab { display: block; font-size: 12.5px; font-weight: 600; margin-bottom: 3px; }
+.ui-input .box, .ui-area .box { display: block; padding: 6px 9px; border: 1px solid var(--rule); border-radius: 6px; color: var(--ink-2); background: var(--bg); min-height: 1.9em; }
+.ui-area .box { min-height: 4.5em; font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 12.5px; }
+.row-btn { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 12px; }
+.row-btn .ui { margin: 0; }
+.ui-button, .ui-primary, .ui-danger { display: inline-block; padding: 5px 14px; border-radius: 6px; border: 1px solid var(--rule); background: var(--surface); font-weight: 600; font-size: 13.5px; }
+.ui-primary { background: #1f883d; border-color: #1a7f37; color: #fff; }
+.ui-danger { color: #cf222e; }
+.ui-link span { color: var(--link); text-decoration: underline; text-underline-offset: 0.15em; }
+.ui-tabs { display: flex; flex-wrap: wrap; gap: 2px; border-bottom: 1px solid var(--rule); margin: 0 -20px 14px; padding: 0 14px; }
+.ui-tabs .tab { padding: 6px 10px 7px; color: var(--ink-2); border-bottom: 2px solid transparent; margin-bottom: -1px; }
+.ui-tabs .tab.on { color: var(--ink); font-weight: 600; border-bottom-color: var(--accent); }
+.ui-path { font-size: 15px; } .ui-path .sep { color: var(--muted); }
+.ui-file { display: flex; gap: 8px; align-items: baseline; padding: 5px 0; border-bottom: 1px solid var(--grid); margin: 0; }
+.ui-file .ico { flex: none; font-size: 13px; }
+.ui-file .fn { flex: none; color: var(--link); }
+.ui-file .fnote { color: var(--muted); font-size: 12.5px; margin-left: auto; text-align: right; }
+.ui-radio, .ui-check { display: flex; gap: 8px; align-items: center; }
+.ui-radio .dot { width: 12px; height: 12px; border-radius: 50%; border: 1.5px solid var(--muted); flex: none; }
+.ui-radio.hi .dot { border: 4px solid var(--accent); }
+.ui-check .tick { color: #1f883d; font-weight: 700; }
+.ui-code { margin: 0 0 10px; padding: 8px 10px; background: var(--surface); border: 1px solid var(--grid); border-radius: 6px; font: 12.5px/1.5 ui-monospace, "SF Mono", Menlo, monospace; white-space: pre-wrap; }
+.ui-banner { padding: 8px 12px; border-radius: 6px; background: var(--surface); border: 1px solid var(--rule); font-size: 13.5px; }
+.ui-menu { display: inline-block; padding: 5px 12px; border: 1px solid var(--rule); border-radius: 6px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12); background: var(--bg); margin-right: 6px; }
+.terminal .page { background: #15171a; color: #d7dae0; font: 13px/1.6 ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+.terminal .ui { margin: 0 0 2px; }
+.terminal .ui-x { color: #e6e6e6; } .terminal .pr { color: #7ee787; }
+.terminal .hi { outline-offset: 2px; }
+
+/* The thing to click */
+.hi { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; animation: hi-pulse 1.6s ease-in-out 2; }
+.ui-tabs .tab.hi { outline-offset: 0; }
+@keyframes hi-pulse { 50% { outline-color: transparent; } }
+.screen-caption { font-family: var(--font-display); font-size: var(--t-xs); color: var(--ink-2); margin: var(--s-2) 0 0; }
+
+/* Narrow screens: no sticky screen; each step shows its own sketch */
+@media (max-width: 860px) {
+  .g-scrolly { display: block; }
+  .g-screen { display: none; }
+  .g-steps { padding: 0; }
+  .g-step { margin-bottom: var(--s-6); }
+  .inline-screen { display: block; margin-top: var(--s-4); }
+  .page { min-height: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .hi { animation: none; } .g-step { transition: none; } }
+
+/* Index */
+.g-list { list-style: none; padding: 0; margin: var(--s-8) 0; }
+.g-list li { padding: var(--s-4) 0; border-top: 1px solid var(--rule); }
+.g-list a { font-family: var(--font-display); font-weight: 800; font-size: var(--t-lg); text-decoration: none; color: var(--ink); }
+.g-list a:hover { color: var(--accent); }
+.g-list p { margin: var(--s-1) 0 0; color: var(--ink-2); }
+.g-list .when { font-family: var(--font-display); font-size: var(--t-xs); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 0 0 var(--s-1); }
+
+/* Long addresses and file names wrap instead of widening the page */
+.g-step, .prose, .g-head { overflow-wrap: anywhere; }
+.g-step code, .prose code { word-break: break-word; }
+.screen { max-width: 100%; }
+@media (max-width: 860px) { .g-step { min-width: 0; } .page { padding: 14px 14px 16px; } .ui-tabs { margin: 0 -14px 12px; padding: 0 8px; } }
