@@ -4,6 +4,7 @@ dek: How to add and change work in a project, what the teaching team sees, and w
 time: 15 minutes to read
 when: Before Phase 1 (Week 6)
 status: draft
+logos: github
 ---
 
 Each project has its own repository in the class organization, made from the class template. The repository travels with the project: your group works in it for one phase, then hands it to the next group, who keep building in the same place.

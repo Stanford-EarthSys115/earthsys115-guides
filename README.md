@@ -6,7 +6,7 @@ The page reuses the class story design system (`css/design.css`, copied from the
 
 ## Editing a guide
 
-Each guide starts with settings between `---` lines (`title`, `dek`, `time`, `when`, and `status: draft` to show the draft banner). Then:
+Each guide starts with settings between `---` lines (`title`, `dek`, `time`, `when`, `status: draft` to show the draft banner, and `logos: github` to show the GitHub mark beside the lab symbol). The lab symbol (`images/lab-mark.svg`, from the lab website) appears on every guide; the GitHub mark (`images/github-mark.svg`) comes from GitHub's own icon set, Primer Octicons. Then:
 
 - `## Heading` starts a new section. Text before the first step of a section is ordinary prose.
 - `::step` starts a step. The lines right after it, up to the first blank line, describe the step and its sketched screen. After the blank line comes the step's text.

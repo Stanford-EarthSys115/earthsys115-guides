@@ -131,7 +131,9 @@
   function build(g) {
     var m = g.meta;
     document.title = (m.title || "Guide") + " · EarthSys 115";
-    var html = '<header class="g-head"><p class="kicker"><a href="./">EarthSys 115 guides</a></p>' +
+    var marks = '<p class="marks"><img src="images/lab-mark.svg" alt="Sustainable Solutions Lab" width="40" height="40">' +
+      (/github/.test(m.logos || "") ? '<span class="gh-mark" role="img" aria-label="GitHub"></span>' : "") + "</p>";
+    var html = '<header class="g-head">' + marks + '<p class="kicker"><a href="./">EarthSys 115 guides</a></p>' +
       "<h1>" + inline(m.title || "") + "</h1>" + (m.dek ? '<p class="dek">' + inline(m.dek) + "</p>" : "") +
       '<p class="meta">' + [m.time ? "About " + esc(m.time) : "", m.when ? esc(m.when) : ""].filter(Boolean).join(" · ") + "</p>" +
       (m.status === "draft" ? '<p class="draft">Draft for the teaching team to test. Screens are sketches, so button labels may differ slightly from what you see.</p>' : "") +

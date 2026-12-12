@@ -4,6 +4,7 @@ dek: By the end you will have a GitHub account, be a member of the class organiz
 time: 25 minutes
 when: Week 4 discussion section
 status: draft
+logos: github
 ---
 
 Every project in this class lives in a GitHub repository: a shared folder that remembers every change anyone makes to it, and who made it. You do not need to know how to code. Almost everything happens in a web browser, by editing text and uploading files.
