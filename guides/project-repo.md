@@ -137,11 +137,11 @@ The session records and the log are both graded in every phase. Never edit or de
 do: Before the deadline, commit everything.
 url: github.com/Stanford-EarthSys115/earthsys115-w27-p03
 - h: earthsys115-w27-p03
-- *banner: Phase 2 is due Thursday at 8:00am. What is on main then is what is graded and handed on.
+- *banner: Phase 2 is due Wednesday at 5:00pm. What is on main then is what is graded and handed on.
 - file: 2-literature/ | updated 3 hours ago
 - file: AI_LOG.md | updated 3 hours ago
 
-At 8:00am on the due date, the teaching team saves a copy of the main branch. That copy is what gets graded and handed to the next group. Anything you commit later does not count, and there are no extensions.
+At 5:00pm on the due date, the day before the work is presented in class, the teaching team saves a copy of the main branch. That copy is what gets graded and handed to the next group in class the next day. Anything you commit later does not count, and there are no extensions.
 
 Commit as you go. Work that lives only on someone's laptop does not exist as far as the next group is concerned.
 
@@ -191,6 +191,6 @@ The template's `README.md` explains how to write the story, add charts and use t
 
 - Edit only the repository you currently hold, and commit straight to **main**.
 - Commit often, with messages a groupmate would understand.
-- What is on main at 8:00am on the due date is graded and handed on.
+- What is on main at 5:00pm on the due date is graded and handed on.
 - Keep the AI log up to date in every phase.
 - Leave a handoff note, and write your receipt memo within 72 hours.
