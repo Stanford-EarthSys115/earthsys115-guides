@@ -2,14 +2,14 @@
 title: Get set up on GitHub
 dek: By the end you will have a GitHub account, be a member of the class organization, and have made your first change to a shared repository.
 time: 25 minutes
-when: Week 4 discussion section
+when: Week 3 discussion section
 status: draft
 logos: github
 ---
 
 Every project in this class lives in a GitHub repository: a shared folder that remembers every change anyone makes to it, and who made it. You do not need to know how to code. Almost everything happens in a web browser, by editing text and uploading files.
 
-Bring a laptop to your Week 4 section. If you already have a GitHub account, skip to step 5.
+Bring a laptop to your Week 3 section. If you already have a GitHub account, skip to step 5.
 
 ## Make an account
 
@@ -112,7 +112,7 @@ If you like, apply at [education.github.com/pack](https://education.github.com/p
 ::step
 do: Tell us your username.
 url: canvas.stanford.edu
-- path: EarthSys 115 > Modules > Week 4
+- path: EarthSys 115 > Modules > Week 3
 - h: GitHub username
 - *input: Your GitHub username = jdoe-climate
 - primary: Submit

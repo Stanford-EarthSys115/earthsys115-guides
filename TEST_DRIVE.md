@@ -8,7 +8,7 @@ The screens are sketches drawn to match GitHub's layout and wording, with GitHub
 
 - [ ] `earthsys115-sandbox` exists in Stanford-EarthSys115 with a `hello/` folder.
 - [ ] Testers (and later all students) have **write** access to the sandbox, for example through a `students` team. Without it, "Add file" and committing to main will not work.
-- [ ] A Canvas assignment called **GitHub username** exists in the Week 4 module.
+- [ ] A Canvas assignment called **GitHub username** exists in the Week 3 module.
 - [ ] Each TA can send organization invitations during section, as students submit their Canvas usernames (the guide now says the invitation comes as soon as the TA sends it), and someone will merge sandbox pull requests.
 - [ ] GitHub Desktop: sign-in path, **Clone a repository** dialog, **Fetch origin** / **Pull origin**, the **Repository** menu, the **Summary** box, **Commit to main**, **Push origin**. The sketches are from memory of the current app.
 

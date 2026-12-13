@@ -2,7 +2,7 @@
 title: Set up an AI assistant through Stanford
 dek: Stanford gives every student free accounts with Claude and with ChatGPT. Here is how to get one, sign in, and set it up to write code in your project.
 time: 15 minutes, plus a wait for your account
-when: Week 4, so it is ready before the projects start
+when: Week 3, so it is ready well before the projects start
 status: draft
 logos: claude/openai
 ---
