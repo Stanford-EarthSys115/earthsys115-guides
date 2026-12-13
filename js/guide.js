@@ -163,8 +163,8 @@
   function build(g) {
     var m = g.meta;
     document.title = (m.title || "Guide") + " · EarthSys 115";
-    // logos: github, or anthropic/openai (a slash shows "one or the other").
-    var NAMES = { github: "GitHub", anthropic: "Anthropic", openai: "OpenAI" };
+    // logos: github, or claude/openai (a slash shows "one or the other").
+    var NAMES = { github: "GitHub", claude: "Claude", openai: "OpenAI" };
     var marks = '<p class="marks"><img src="images/lab-mark.svg" alt="Sustainable Solutions Lab" width="40" height="40">' +
       (m.logos || "").split(/\s+/).filter(Boolean).map(function (grp) {
         return grp.split("/").filter(function (k) { return NAMES[k]; }).map(function (k) {

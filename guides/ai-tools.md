@@ -4,7 +4,7 @@ dek: Stanford gives every student free accounts with Claude and with ChatGPT. He
 time: 15 minutes, plus a wait for your account
 when: Week 4, so it is ready before the projects start
 status: draft
-logos: anthropic/openai
+logos: claude/openai
 ---
 
 You are encouraged to use AI tools in the project. You may not use them on homework or the midterm. Whatever you use, the course rules at the end of this guide apply.
@@ -136,6 +136,8 @@ app: desktop
 - text: Repository settings...
 
 In GitHub Desktop, choose **Repository**, then **Open in Terminal** (or **Open in Command Prompt** on Windows). A terminal window opens, already in your project folder.
+
+Any terminal program works: the one that comes with your computer (Terminal on a Mac, PowerShell or Windows Terminal on Windows), or another you prefer, such as iTerm2, Rex, Ghostty or Warp. To use one that GitHub Desktop does not open for you, start it and go to the project folder with `cd`, for example `cd ~/Documents/GitHub/earthsys115-w27-p07`. You can choose which terminal **Open in Terminal** starts in GitHub Desktop's settings, under **Integrations**.
 
 ::step
 do: Make sure Python is installed.
