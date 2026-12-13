@@ -53,3 +53,11 @@ Checked on 13 Dec 2026 against GitHub's live pages (signed out) and the screensh
 - [ ] How the TAs switch access at each rotation (not yet automated; the TA tools need a rotate command).
 - [ ] Publishing from a private project repository (possible since the organization moved to GitHub Team on 13 Dec 2026): turn on Pages for one test project. On GitHub Team the repository stays private but the published story is public to anyone with the address (limiting it to members needs GitHub Enterprise).
 - [ ] The story address appears under **About** on the repository page (the TAs must add it there when they set up each repository).
+
+## Work on your project with an AI assistant
+
+- [ ] Try each working style once on a sandbox copy: writing the code yourself with the chat app, Claude Code or Codex in the terminal, and the browser only (upload a CSV to the chat app, then **Add file > Upload files** on GitHub).
+- [ ] Do the chat apps let a Stanford user share a link to a chat with classmates? The guide says "if the app lets you". Replace that with what is true.
+- [ ] Make a chart by copying one of the template's examples, preview it with `python3 -m http.server 8000`, and check the guide's description matches.
+- [ ] The "pick up where they left off" prompt: does the assistant's summary match the files?
+- [ ] Are the good and weak log-entry examples the standard you want to grade to?

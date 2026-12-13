@@ -255,3 +255,5 @@ Click **Push origin** at the top right. Until you push, the changes exist only o
 ## If you hit a limit
 
 Standard accounts have usage limits that Stanford cannot raise or reset. If you reach one, you have to wait for it to clear. In Claude, see **Settings**, then **Usage**. In Codex, type `/status`. Problems with an account go to Stanford's help desk through the link on each service page.
+
+Next: [work on your project with an AI assistant](guide.html?g=working-with-ai), with examples for different working styles.

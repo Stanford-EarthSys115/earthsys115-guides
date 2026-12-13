@@ -129,7 +129,7 @@ url: github.com/Stanford-EarthSys115/earthsys115-w27-p03/edit/main/AI_LOG.md
 
 Sessions with Claude Code or Codex are recorded for you in `ai-log/sessions/` ([set up in the AI guide](guide.html?g=ai-tools)), so you never copy prompts by hand. What only you can write is how you checked the result. For each substantive result an AI tool gave you, add an entry to `AI_LOG.md`, newest at the top: which session or chat it came from, how you checked it, and what you kept. Log any use of the Claude or ChatGPT chat apps here too, since those are not recorded automatically.
 
-The session records and the log are both graded in every phase. Never edit or delete a session record: a check runs on every push and flags it.
+Examples of good and weak entries are in [the guide to working with an AI assistant](guide.html?g=working-with-ai). The session records and the log are both graded in every phase. Never edit or delete a session record: a check runs on every push and flags it.
 
 ## Hand it on
 
