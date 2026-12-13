@@ -121,3 +121,4 @@ code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-si
 .d-seg .oct { fill: #fff; }
 .desktop .ui-primary { background: #0969da; border-color: #0860ca; }
 .desktop .chrome .ttl { margin: 0 auto; }
+.b-sep { width: 0; height: 30px; border-left: 1.5px solid var(--muted); margin: 0 2px; }

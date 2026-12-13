@@ -165,7 +165,9 @@
     document.title = (m.title || "Guide") + " · EarthSys 115";
     // logos: github, or claude/openai (a slash shows "one or the other").
     var NAMES = { github: "GitHub", claude: "Claude", openai: "OpenAI" };
+    // A thin vertical rule after the lab's symbol pairs it with the other marks.
     var marks = '<p class="marks"><img src="images/lab-mark.svg" alt="Sustainable Solutions Lab" width="40" height="40">' +
+      (m.logos ? '<span class="b-sep" aria-hidden="true"></span>' : "") +
       (m.logos || "").split(/\s+/).filter(Boolean).map(function (grp) {
         return grp.split("/").filter(function (k) { return NAMES[k]; }).map(function (k) {
           return '<span class="b-mark b-' + k + '" role="img" aria-label="' + NAMES[k] + '"></span>';
