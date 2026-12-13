@@ -13,7 +13,7 @@ The screens are sketches drawn to match GitHub's layout and wording, with GitHub
 
 ## Get set up on GitHub
 
-Checked on 13 Dec 2026 against GitHub's live pages (signed out) and the screenshots in GitHub's own help pages: the organization page and its tabs, the repository page (tabs, **{history} N Commits**, folder icons), the file toolbar (**Preview / Code / Blame**, **Raw**, the pencil), the commits page, **Add file > Create new file**, the file-name box with **Cancel changes** and **Commit changes...**, the commit dialog's two radio options and the `<username>-patch-1` branch name, **Propose changes**, the **Compare & pull request** wording, and the 2FA path and button names. Still to check, because they need a signed-in or brand-new account:
+Checked on 13 Dec 2026 against GitHub's live pages (signed out) and the screenshots in GitHub's own help pages: the organization page and its tabs, the repository page (tabs, the clock-icon **N Commits** link, folder icons), the file toolbar (**Preview / Code / Blame**, **Raw**, the pencil), the commits page, **Add file > Create new file**, the file-name box with **Cancel changes** and **Commit changes...**, the commit dialog's two radio options and the `<username>-patch-1` branch name, **Propose changes**, the **Compare & pull request** wording, and the 2FA path and button names. Still to check, because they need a signed-in or brand-new account:
 
 - [ ] Sign-up page: heading (**Sign up for GitHub**?), the Google/Apple buttons, the Country/Region field, and whether the button says **Create account**. GitHub blocked automated access to this page, so the sketch is from memory.
 - [ ] The puzzle and the emailed code.
