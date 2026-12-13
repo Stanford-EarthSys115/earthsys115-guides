@@ -50,5 +50,5 @@ Checked on 13 Dec 2026 against GitHub's live pages (signed out) and the screensh
 - [ ] Upload limit in the browser (the guide says 25 MB).
 - [ ] github.dev opens with the period key, and its commit button.
 - [ ] How the TAs switch access at each rotation (not yet automated; the TA tools need a rotate command).
-- [ ] Publishing from a private project repository (possible since the organization moved to GitHub Team on 13 Dec 2026): turn on Pages for one test project and confirm only signed-in members can see the story, or that it is public, whichever you want for the class.
+- [ ] Publishing from a private project repository (possible since the organization moved to GitHub Team on 13 Dec 2026): turn on Pages for one test project. On GitHub Team the repository stays private but the published story is public to anyone with the address (limiting it to members needs GitHub Enterprise).
 - [ ] The story address appears under **About** on the repository page (the TAs must add it there when they set up each repository).
