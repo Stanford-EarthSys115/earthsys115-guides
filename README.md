@@ -30,7 +30,8 @@ Then one line for each thing on the sketched screen, starting with `- `. Put `*`
 | `area: line one // line two` | A larger text box |
 | `button`, `primary`, `danger` | A button: plain, green, or red |
 | `buttons: One \| *Two` | A row of buttons; `*` highlights one |
-| `tabs: Code \| *Settings` | A row of tabs; `*` marks the current one |
+| `tabs: Code \| *Settings` | A row of tabs; `*` marks the current one, `!` the current one highlighted as the thing to click |
+| `{pencil}` | A GitHub icon (Octicons): pencil, history, plus, copy, download, caret, more, folder, file, branch, pr, commit |
 | `path: repo > folder > file` | A breadcrumb |
 | `file: name \| note` | A file or folder row (a folder if the name ends in `/`) |
 | `radio`, `check` | A radio choice or a ticked item |

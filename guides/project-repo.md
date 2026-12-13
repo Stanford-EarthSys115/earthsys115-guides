@@ -45,9 +45,10 @@ Every phase folder has a `README.md` saying what belongs in it. The group before
 do: Edit a text file.
 url: github.com/Stanford-EarthSys115/earthsys115-w27-p03/blob/main/2-literature/synthesis.md
 - path: earthsys115-w27-p03 > 2-literature > synthesis.md
-- *buttons: *Edit this file (pencil icon) | Raw | History
+- tabs: *Preview | Code | Blame
+- *buttons: Raw | {copy} | {download} | *{pencil} | {caret}
 
-Open a file and click the pencil icon. Text files ending in `.md` are written in Markdown: `#` for a heading, `**bold**`, `- ` for a list. The **Preview** tab shows how it will look.
+Open a file and click the pencil {pencil} at the right of the toolbar above the text (GitHub labels it **Edit this file**). Text files ending in `.md` are written in Markdown: `#` for a heading, `**bold**`, `- ` for a list. The **Preview** tab shows how it will look.
 
 ::step
 do: Commit straight to main.

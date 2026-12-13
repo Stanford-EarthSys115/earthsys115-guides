@@ -2,7 +2,7 @@
 
 Before the guides go to students, each member of the teaching team should work through them on their own laptop, ideally with a fresh GitHub account or a browser profile where they are signed out, and note anything that does not match. Post problems in #earthsys115-w27, or edit the guide's Markdown file directly.
 
-The screens are sketches. What matters is that every **button label, menu name and address** in the step text matches what you actually see.
+The screens are sketches drawn to match GitHub's layout and wording, with GitHub's own icons. What matters most is that every **button label, menu name and address** in the step text matches what you actually see.
 
 ## Before the test drive (setup the guides depend on)
 
@@ -13,13 +13,15 @@ The screens are sketches. What matters is that every **button label, menu name a
 
 ## Get set up on GitHub
 
-- [ ] Sign-up page fields and the **Continue** button; the puzzle and the emailed code.
+Checked on 13 Dec 2026 against GitHub's live pages (signed out) and the screenshots in GitHub's own help pages: the organization page and its tabs, the repository page (tabs, **{history} N Commits**, folder icons), the file toolbar (**Preview / Code / Blame**, **Raw**, the pencil), the commits page, **Add file > Create new file**, the file-name box with **Cancel changes** and **Commit changes...**, the commit dialog's two radio options and the `<username>-patch-1` branch name, **Propose changes**, the **Compare & pull request** wording, and the 2FA path and button names. Still to check, because they need a signed-in or brand-new account:
+
+- [ ] Sign-up page: heading (**Sign up for GitHub**?), the Google/Apple buttons, the Country/Region field, and whether the button says **Create account**. GitHub blocked automated access to this page, so the sketch is from memory.
+- [ ] The puzzle and the emailed code.
 - [ ] Whether GitHub asks personalization questions and offers plans, and what the skip button says.
-- [ ] Path to two-factor authentication: profile picture, **Settings**, **Password and authentication**, **Enable two-factor authentication**.
-- [ ] Recovery codes screen and its buttons.
-- [ ] Invitation email wording and the **Join** button; the invitation address works.
-- [ ] In the sandbox: **Add file**, **Create new file**, the commit dialog wording, both radio options, **Propose changes**, **Create pull request**.
-- [ ] Where the commit history link is (**Commits** or **History**) on the repository page.
+- [ ] The menu under the profile picture, and **Settings**.
+- [ ] Recovery codes screen: is **Download** the only button now?
+- [ ] Invitation email wording and the **Join Stanford-EarthSys115** button; the invitation address works.
+- [ ] The **Open a pull request** page: the base/compare line and **Create pull request**.
 - [ ] Time: does it fit in 25 minutes for someone new to GitHub?
 
 ## Set up an AI assistant through Stanford

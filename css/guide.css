@@ -52,8 +52,9 @@ code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-si
 .ui-tabs .tab.on { color: var(--ink); font-weight: 600; border-bottom-color: var(--accent); }
 .ui-path { font-size: 15px; } .ui-path .sep { color: var(--muted); }
 .ui-file { display: flex; gap: 8px; align-items: baseline; padding: 5px 0; border-bottom: 1px solid var(--grid); margin: 0; }
-.ui-file .ico { flex: none; font-size: 13px; }
-.ui-file .fn { flex: none; color: var(--link); }
+.ui-file .ico { flex: none; align-self: center; display: flex; }
+.ui-file .oct-folder { fill: #54aeff; }
+.ui-file .fn { flex: none; color: var(--ink); }
 .ui-file .fnote { color: var(--muted); font-size: 12.5px; margin-left: auto; text-align: right; }
 .ui-radio, .ui-check { display: flex; gap: 8px; align-items: center; }
 .ui-radio .dot { width: 12px; height: 12px; border-radius: 50%; border: 1.5px solid var(--muted); flex: none; }
@@ -102,3 +103,8 @@ code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-si
 .marks { display: flex; align-items: center; gap: var(--s-3); margin: 0 0 var(--s-4); }
 .marks img { width: 40px; height: 40px; display: block; }
 .gh-mark { width: 34px; height: 34px; display: block; background: var(--ink); -webkit-mask: url(../images/github-mark.svg) center / contain no-repeat; mask: url(../images/github-mark.svg) center / contain no-repeat; }
+
+/* GitHub icons (Octicons) inside sketches and step text */
+.oct { display: inline-block; vertical-align: -0.15em; fill: currentColor; flex: none; }
+.ui-button .oct, .ui-primary .oct, .ui-tabs .oct, .ui-menu .oct { margin: 0 2px; }
+.ui-button.icon-only { padding: 5px 8px; }
