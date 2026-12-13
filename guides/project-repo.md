@@ -23,11 +23,17 @@ url: github.com/Stanford-EarthSys115/earthsys115-w27-p03
 - file: 3-plan/ | Phase 3
 - file: 4-analysis/ | Phase 4: data, code, charts
 - file: receipt-memos/ | one memo per handoff
-- file: story.md | Phase 5: the story
+- file: images/ | Phase 5: pictures for the story
+- file: css/ | the story's design (leave as is)
+- file: js/ | the story's charts (leave as is)
+- *file: story.md | Phase 5: the story's text
+- *file: index.html | Phase 5: the story page, built from story.md
 - file: METHODS.md | Phase 5: methods note
 - file: AI_LOG.md | every phase
 
-Your TA will tell you which repository you hold. There is a folder for each phase, a folder for receipt memos, and the files for the final story.
+Your TA will tell you which repository you hold. There is a folder for each of Phases 1 to 4 and a folder for receipt memos.
+
+Phase 5 has no folder of its own because the story is the repository's front page: `story.md` and `METHODS.md` sit at the top level, and `index.html` turns `story.md` into the published web page. Your story lives in this same repository, not a separate one, so it carries the whole trail of work that led to it.
 
 ::step
 do: Read the phase folder before you start.
