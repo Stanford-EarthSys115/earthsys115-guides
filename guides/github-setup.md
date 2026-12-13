@@ -135,6 +135,23 @@ url: github.com/Stanford-EarthSys115
 
 As a member you can read every repository in the organization, including every project once the projects start. You can only change the ones you have been given access to.
 
+::step
+do: Get to know the repository.
+url: github.com/Stanford-EarthSys115/earthsys115-project-template
+- path: Stanford-EarthSys115 > earthsys115-project-template
+- tabs: *Code | Issues | Pull requests
+- *file: 1-question | folder
+- *file: 2-literature | folder
+- file: README.md | what this repository is for
+- file: story.md | the story text
+- link: Commits (full history)
+
+Click **earthsys115-project-template**. A **repository** (or "repo") is the basic unit of GitHub. It is one project's folder: all its files and subfolders, plus the complete history of every change, plus a list of who is allowed to change it.
+
+Everything else on GitHub hangs off a repository. Commits, pull requests, access and the published story page all belong to one repository. When we say "your project," we mean your project's repository, and when your group hands a project on, the repository is what changes hands.
+
+Each project in this class gets its own repository, copied from this template, so every project starts with the same folders.
+
 ## Make your first change
 
 The **earthsys115-sandbox** repository is for practice. Nothing you do there is graded, and nothing can break.
