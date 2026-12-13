@@ -39,6 +39,7 @@ Checked on 13 Dec 2026 against GitHub's live pages (signed out) and the screensh
 - [ ] Codex install (`npm install -g @openai/codex`), **Sign in with ChatGPT**, and choosing the Stanford workspace. Also not described on Stanford's pages.
 - [ ] Windows: the PowerShell install command for Claude Code, and Command Prompt for Codex.
 - [ ] **AI session records.** In a project repository made from the current template: Claude Code's trust question and its exact wording; whether Claude Code also asks to approve the project's hooks; Codex's trust question and its `/hooks` screen. Then confirm that a file appears in `ai-log/sessions/` with your prompts, and that pushing it gives a green check on GitHub.
+- [ ] **AGENTS.md.** Ask the assistant for a substantive change (a new analysis script) and see whether it explains the change, suggests a check, and offers to draft an `AI_LOG.md` entry while leaving the check for you to write. Near the end, does it remind you to commit and push?
 - [ ] The same on Windows, where the settings assume Python is installed and on the PATH.
 - [ ] `python3 --version` on a new Mac: does it offer the developer tools install as described?
 - [ ] Where usage is shown (Claude **Settings > Usage**; `/status` in Codex).
