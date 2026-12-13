@@ -110,8 +110,8 @@
       case "text": return '<p class="' + cls + '">' + inline(x) + "</p>";
       case "small": return '<p class="' + cls + '">' + inline(x) + "</p>";
       case "input": {
-        var p = x.split(" = ");
-        return '<div class="' + cls + '"><span class="lab">' + inline(p[0]) + '</span><span class="box">' + (p[1] ? inline(p[1]) : "&nbsp;") + "</span></div>";
+        var p = /^= /.test(x) ? ["", x.slice(2)] : x.split(" = ");  // "= value" is a box with no label
+        return '<div class="' + cls + '">' + (p[0] ? '<span class="lab">' + inline(p[0]) + "</span>" : "") + '<span class="box">' + (p[1] ? inline(p[1]) : "&nbsp;") + "</span></div>";
       }
       case "area": return '<div class="' + cls + '"><span class="box">' + x.split(" // ").map(inline).join("<br>") + "</span></div>";
       case "button": case "primary": case "danger":
@@ -142,12 +142,20 @@
       default: return '<p class="ui">' + inline(x) + "</p>";
     }
   }
+  // app: terminal draws a terminal window; app: desktop draws GitHub Desktop, with its
+  // toolbar (repo:, branch:, and toolbar: for the third button, "*" to highlight it).
   function screen(set, ui) {
-    var term = set.app === "terminal";
-    var top = term
-      ? '<div class="chrome"><span class="dots"><i></i><i></i><i></i></span><span class="ttl">' + esc(set.title || "Terminal") + "</span></div>"
-      : '<div class="chrome"><span class="dots"><i></i><i></i><i></i></span><span class="url">' + esc(set.url || "") + "</span></div>";
-    return '<div class="screen ' + (term ? "terminal" : "browser") + '">' + top + '<div class="page">' + ui.map(item).join("") + "</div></div>" +
+    var term = set.app === "terminal", desk = set.app === "desktop", dots = '<span class="dots"><i></i><i></i><i></i></span>';
+    var top = term ? '<div class="chrome">' + dots + '<span class="ttl">' + esc(set.title || "Terminal") + "</span></div>"
+      : desk ? '<div class="chrome">' + dots + '<span class="ttl">' + esc(set.title || "GitHub Desktop") + "</span></div>"
+      : '<div class="chrome">' + dots + '<span class="url">' + esc(set.url || "") + "</span></div>";
+    if (desk) {
+      var tb = set.toolbar || "Fetch origin // Last fetched just now", th = tb.charAt(0) === "*"; tb = (th ? tb.slice(1) : tb).split(" // ");
+      top += '<div class="d-bar"><span class="d-seg"><small>Current repository</small>' + inline(set.repo || "earthsys115-w27-p07") + " " + icon("caret") +
+        '</span><span class="d-seg"><small>Current branch</small>' + icon("branch") + " " + inline(set.branch || "main") + " " + icon("caret") +
+        '</span><span class="d-seg' + (th ? " hi" : "") + '"><small>' + inline(tb[1] || "") + "</small>" + inline(tb[0]) + "</span></div>";
+    }
+    return '<div class="screen ' + (term ? "terminal" : desk ? "desktop" : "browser") + '">' + top + '<div class="page">' + ui.map(item).join("") + "</div></div>" +
       (set.caption ? '<p class="screen-caption">' + inline(set.caption) + "</p>" : "");
   }
 
@@ -155,8 +163,14 @@
   function build(g) {
     var m = g.meta;
     document.title = (m.title || "Guide") + " · EarthSys 115";
+    // logos: github, or anthropic/openai (a slash shows "one or the other").
+    var NAMES = { github: "GitHub", anthropic: "Anthropic", openai: "OpenAI" };
     var marks = '<p class="marks"><img src="images/lab-mark.svg" alt="Sustainable Solutions Lab" width="40" height="40">' +
-      (/github/.test(m.logos || "") ? '<span class="gh-mark" role="img" aria-label="GitHub"></span>' : "") + "</p>";
+      (m.logos || "").split(/\s+/).filter(Boolean).map(function (grp) {
+        return grp.split("/").filter(function (k) { return NAMES[k]; }).map(function (k) {
+          return '<span class="b-mark b-' + k + '" role="img" aria-label="' + NAMES[k] + '"></span>';
+        }).join('<span class="b-or" aria-label="or">/</span>');
+      }).join("") + "</p>";
     var html = '<header class="g-head">' + marks + '<p class="kicker"><a href="./">EarthSys 115 guides</a></p>' +
       "<h1>" + inline(m.title || "") + "</h1>" + (m.dek ? '<p class="dek">' + inline(m.dek) + "</p>" : "") +
       '<p class="meta">' + [m.time ? "About " + esc(m.time) : "", m.when ? esc(m.when) : ""].filter(Boolean).join(" · ") + "</p>" +

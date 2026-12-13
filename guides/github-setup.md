@@ -117,7 +117,7 @@ url: canvas.stanford.edu
 - *input: Your GitHub username = jdoe-climate
 - primary: Submit
 
-Submit your username in the Canvas assignment called **GitHub username**. Only the teaching team sees it. We use it to invite you to the class organization.
+Submit your username in the Canvas assignment called **GitHub username**. Only the teaching team sees it. Your TA uses it to invite you to the class organization, during section.
 
 ::step
 do: Accept the invitation.
@@ -127,7 +127,7 @@ url: github.com/orgs/Stanford-EarthSys115/invitation
 - *primary: Join Stanford-EarthSys115
 - button: Decline
 
-Within a day or so you will get an email from GitHub inviting you to **Stanford-EarthSys115**. Click the link in it and accept.
+As soon as your TA sends the invitation, GitHub emails your Stanford address, inviting you to **Stanford-EarthSys115**. Click the link in it and accept. Tell your TA if nothing has arrived after a few minutes.
 
 If you cannot find the email, go to [github.com/orgs/Stanford-EarthSys115/invitation](https://github.com/orgs/Stanford-EarthSys115/invitation) while signed in.
 
@@ -287,7 +287,7 @@ That is the whole cycle. In the in-class exercises, you will submit your answers
 
 - You can sign in to GitHub, with two-factor authentication turned on and your recovery codes saved.
 - Your username is on Canvas.
-- You have joined **Stanford-EarthSys115**.
+- You have accepted the invitation and joined **Stanford-EarthSys115**.
 - Your hello file is in the sandbox, and you have opened one pull request.
 
 If any of these did not work, tell your TA before you leave. Next: [set up an AI assistant through Stanford](guide.html?g=ai-tools).

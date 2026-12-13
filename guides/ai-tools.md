@@ -1,9 +1,10 @@
 ---
 title: Set up an AI assistant through Stanford
-dek: Stanford gives every student free accounts with Claude and with ChatGPT. Here is how to get one, sign in, and, if you want, use it to write code for your project.
+dek: Stanford gives every student free accounts with Claude and with ChatGPT. Here is how to get one, sign in, and set it up to write code in your project.
 time: 15 minutes, plus a wait for your account
 when: Week 4, so it is ready before the projects start
 status: draft
+logos: anthropic/openai
 ---
 
 You are encouraged to use AI tools in the project. You may not use them on homework or the midterm. Whatever you use, the course rules at the end of this guide apply.
@@ -83,7 +84,9 @@ Both companies offer desktop apps, at [claude.ai/download](https://claude.ai/dow
 
 ## For code: get your project onto your computer
 
-You only need this part if you want an AI assistant to write or change code for your analysis (usually in Phase 4) or your story (Phase 5). The assistant works on a copy of the repository on your computer, and you send the changes back to GitHub.
+Most of the class will want this part. The analysis in Phase 4 and the scrolling story in Phase 5 both mean writing code, and an AI assistant that works inside your project folder makes that much easier. If you are confident in your own coding and do not want AI help, this part is optional.
+
+The assistant works on a copy of the repository on your computer, and you send the changes back to GitHub. GitHub Desktop is the app that keeps the two in step.
 
 ::step
 do: Install GitHub Desktop and sign in.
@@ -92,18 +95,30 @@ url: desktop.github.com
 - *primary: Download for macOS
 - small: Also available for Windows
 
-Download [GitHub Desktop](https://desktop.github.com) and sign in with your GitHub account. It is the simplest way to copy a repository to your computer and send changes back.
+Download [GitHub Desktop](https://desktop.github.com), open it, and sign in with your GitHub account (on a Mac, **GitHub Desktop > Settings > Accounts**; on Windows, **File > Options > Accounts**).
 
 ::step
 do: Clone your project repository.
-app: terminal
-title: GitHub Desktop
-- *>: File > Clone repository...
-- >: Stanford-EarthSys115/earthsys115-w27-p07
-- >: Local path: Documents/GitHub/earthsys115-w27-p07
-- >: [ Clone ]
+app: desktop
+repo: No repository
+- h: Clone a repository
+- tabs: *GitHub.com | GitHub Enterprise | URL
+- input: = Filter your repositories
+- small: Stanford-EarthSys115
+- text: earthsys115-sandbox
+- *text: **earthsys115-w27-p07**
+- input: Local path = /Users/you/Documents/GitHub/earthsys115-w27-p07
+- buttons: Cancel
+- primary: Clone
 
-In GitHub Desktop, choose **File**, then **Clone repository**, pick the project you currently hold, and click **Clone**. Before you start each session, click **Fetch origin** so you have your groupmates' latest work.
+In GitHub Desktop, choose **File**, then **Clone repository...**. On the **GitHub.com** tab, pick the project your group currently holds and click **Clone**. "Cloning" makes a copy of the repository on your computer, in the folder shown under **Local path**. ::step
+do: Before each session, fetch your groupmates' work.
+app: desktop
+toolbar: *Fetch origin // Last fetched 2 hours ago
+- tabs: *Changes | History
+- small: No local changes
+
+Before you start work, click **Fetch origin** at the top right. If it then says **Pull origin**, click that too. Now your copy has your groupmates' latest changes.
 
 ## For code: Claude Code or Codex
 
@@ -111,13 +126,16 @@ Both run in your computer's terminal, inside the project folder. They can read y
 
 ::step
 do: Open a terminal in the project folder.
-app: terminal
-title: Terminal: earthsys115-w27-p07
-- >: In GitHub Desktop: Repository > Open in Terminal
-- $: pwd
-- >: /Users/you/Documents/GitHub/earthsys115-w27-p07
+app: desktop
+- small: Repository menu
+- text: Push
+- text: Pull
+- text: View on GitHub
+- *menu: Open in Terminal
+- text: Show in Finder
+- text: Repository settings...
 
-In GitHub Desktop, choose **Repository**, then **Open in Terminal** (or **Open in Command Prompt** on Windows).
+In GitHub Desktop, choose **Repository**, then **Open in Terminal** (or **Open in Command Prompt** on Windows). A terminal window opens, already in your project folder.
 
 ::step
 do: Install and start Claude Code.
@@ -164,16 +182,26 @@ title: Terminal: claude
 Describe the task in plain words, one piece at a time. Read what it proposes before you approve it. Then check the result yourself, for example against a total you can work out by hand.
 
 ::step
-do: Send your changes back to GitHub.
-app: terminal
-title: GitHub Desktop
-- >: Changes (2)
-- >: 4-analysis/code/area_by_county.py
-- >: AI_LOG.md
-- >: Summary: Add county rooftop area script, checked against state total
-- *>: [ Commit to main ]   then   [ Push origin ]
+do: Commit your changes.
+app: desktop
+- tabs: *Changes (2) | History
+- check: 4-analysis/code/area_by_county.py
+- check: AI_LOG.md
+- input: = Add county rooftop area script, checked against state total
+- area: Description
+- *primary: Commit to main
 
-Back in GitHub Desktop, you will see the changed files. Write a summary, click **Commit to main**, then **Push origin**. Until you push, the changes exist only on your computer.
+Back in GitHub Desktop, the **Changes** tab lists the files that changed. In the **Summary** box at the bottom left, say what you did, then click **Commit to main**.
+
+::step
+do: Push, so your group can see it.
+app: desktop
+toolbar: *Push origin // 1 commit to push
+- tabs: Changes | *History
+- text: **Add county rooftop area script, checked against state total**
+- small: you · just now
+
+Click **Push origin** at the top right. Until you push, the changes exist only on your computer, and nobody else (including the teaching team) can see them.
 
 ## The rules for this class
 
