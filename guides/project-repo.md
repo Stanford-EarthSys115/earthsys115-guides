@@ -29,7 +29,8 @@ url: github.com/Stanford-EarthSys115/earthsys115-w27-p03
 - *file: story.md | Phase 5: the story's text
 - *file: index.html | Phase 5: the story page, built from story.md
 - file: METHODS.md | Phase 5: methods note
-- file: AI_LOG.md | every phase
+- file: ai-log/ | AI session records, written automatically
+- file: AI_LOG.md | every phase: how you checked AI results
 
 Your TA will tell you which repository you hold. There is a folder for each of Phases 1 to 4 and a folder for receipt memos.
 
@@ -123,10 +124,12 @@ Click **Commits** on the repository page, then any commit, to see exactly what c
 do: Add an entry to AI_LOG.md.
 url: github.com/Stanford-EarthSys115/earthsys115-w27-p03/edit/main/AI_LOG.md
 - path: earthsys115-w27-p03 > AI_LOG.md
-- *area: ### 2027-02-15 · Phase 2 · who: Maya // **What was asked:** find studies of rooftop solar costs since 2020 // **How it was checked:** opened all six; two did not exist and were removed
+- *area: ### 2027-02-15 · Phase 2 · who: Maya // **From:** ChatGPT chat, asked for studies of rooftop solar costs since 2020 // **How it was checked:** opened all six; two did not exist and were removed
 - primary: Commit changes...
 
-Each time you use an AI tool for real work, add an entry to `AI_LOG.md`, newest at the top: what you asked, what you used, and how you checked it. The template's own log shows a complete example. The log is graded in every phase.
+Sessions with Claude Code or Codex are recorded for you in `ai-log/sessions/` ([set up in the AI guide](guide.html?g=ai-tools)), so you never copy prompts by hand. What only you can write is how you checked the result. For each substantive result an AI tool gave you, add an entry to `AI_LOG.md`, newest at the top: which session or chat it came from, how you checked it, and what you kept. Log any use of the Claude or ChatGPT chat apps here too, since those are not recorded automatically.
+
+The session records and the log are both graded in every phase. Never edit or delete a session record: a check runs on every push and flags it.
 
 ## Hand it on
 

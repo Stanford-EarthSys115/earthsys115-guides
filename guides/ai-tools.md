@@ -138,6 +138,17 @@ app: desktop
 In GitHub Desktop, choose **Repository**, then **Open in Terminal** (or **Open in Command Prompt** on Windows). A terminal window opens, already in your project folder.
 
 ::step
+do: Make sure Python is installed.
+app: terminal
+title: Terminal: earthsys115-w27-p07
+- *$: python3 --version
+- >: Python 3.13.1
+
+Type `python3 --version` and press Return. If you see a version number, you are set. On a Mac, if instead a window offers to install the command line developer tools, click **Install** and wait for it to finish. On Windows, install Python from [python.org](https://www.python.org/downloads/) and tick **Add python.exe to PATH** on the first screen.
+
+You will likely use Python for your analysis anyway. Your project also needs it to record your AI sessions (see below).
+
+::step
 do: Install and start Claude Code.
 app: terminal
 title: Terminal: earthsys115-w27-p07
@@ -172,6 +183,33 @@ If you chose ChatGPT Edu, install Codex with `npm install -g @openai/codex` (thi
 Stanford allows Codex on your own computer only. Codex Cloud is turned off for Stanford accounts.
 
 ::step
+do: Trust the project's settings, so your sessions are recorded.
+app: terminal
+title: Terminal: claude
+- >: Do you trust the files in this folder?
+- >: /Users/you/Documents/GitHub/earthsys115-w27-p07
+- *>: > 1. Yes, proceed
+- >:   2. No, exit
+
+The first time you start Claude Code or Codex in your project folder, it asks whether you trust the folder. Choose **Yes**. This lets the project's own settings run, and one of them records your session.
+
+**This is required for project work.** Every project repository records each session with Claude Code or Codex in `ai-log/sessions/`: every prompt you type, word for word, and every file the assistant changes or command it runs. That record shows your work to the teaching team and to the groups after you, so you no longer copy prompts into `AI_LOG.md` by hand. AI-written work with no session record counts as unlogged AI use.
+
+In Codex, also type `/hooks` once, and trust the hooks it lists for this project. Codex skips a project's hooks until you do.
+
+::step
+do: Check that your first session was recorded.
+app: desktop
+- tabs: *Changes (1) | History
+- *check: ai-log/sessions/2027-02-01-1412-jdoe-climate-claude-1a2b3c4d.md
+- input: = Record my first AI session
+- *primary: Commit to main
+
+Ask the assistant anything, for example "What is in this repository?". Then look in GitHub Desktop: a new file in `ai-log/sessions/` appears under **Changes**. Commit and push it. Your TA will check that it is there.
+
+If no file appears, ask your TA before you go on. Never edit or delete a session file. A check runs every time you push and flags any change to one.
+
+::step
 do: Ask for one small thing, and check it.
 app: terminal
 title: Terminal: claude
@@ -186,12 +224,12 @@ do: Commit your changes.
 app: desktop
 - tabs: *Changes (2) | History
 - check: 4-analysis/code/area_by_county.py
-- check: AI_LOG.md
+- check: ai-log/sessions/2027-02-23-1412-jdoe-climate-claude-1a2b3c4d.md
 - input: = Add county rooftop area script, checked against state total
 - area: Description
 - *primary: Commit to main
 
-Back in GitHub Desktop, the **Changes** tab lists the files that changed. In the **Summary** box at the bottom left, say what you did, then click **Commit to main**.
+Back in GitHub Desktop, the **Changes** tab lists the files that changed, including your session record in `ai-log/sessions/`. Leave it ticked. In the **Summary** box at the bottom left, say what you did, then click **Commit to main**.
 
 ::step
 do: Push, so your group can see it.
@@ -206,7 +244,8 @@ Click **Push origin** at the top right. Until you push, the changes exist only o
 ## The rules for this class
 
 - **No AI on homework or the midterm.** In the project, AI tools are encouraged.
-- **Log it.** Every substantive use goes in `AI_LOG.md`: what you asked, what you used, and how you checked it.
+- **Let it record.** Use Claude Code or Codex on the project only with the project's settings trusted, so each session is recorded in `ai-log/sessions/`. Commit those files with your work and never edit them.
+- **Log your checks.** In `AI_LOG.md`, note how you checked each substantive result and what you kept, and log any use of the Claude or ChatGPT chat apps, which are not recorded automatically.
 - **Check everything.** Every number, citation and claim must be checked against your data or a primary source. A citation that does not exist, or does not say what you claim, is a serious error.
 - **Understand it.** Do not use a method or calculation you cannot explain and have not tested. The project description lists good ways to check.
 - **Stanford's data rules apply.** Do not enter payment card numbers, export-controlled or government-restricted information into any AI tool.

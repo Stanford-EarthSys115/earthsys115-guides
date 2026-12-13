@@ -36,6 +36,9 @@ Checked on 13 Dec 2026 against GitHub's live pages (signed out) and the screensh
 - [ ] Claude Code install command and first-run sign-in screen, with a Stanford account. Stanford's pages do not describe Claude Code sign-in, so this step is written from the general Claude Code sign-in and must be checked.
 - [ ] Codex install (`npm install -g @openai/codex`), **Sign in with ChatGPT**, and choosing the Stanford workspace. Also not described on Stanford's pages.
 - [ ] Windows: the PowerShell install command for Claude Code, and Command Prompt for Codex.
+- [ ] **AI session records.** In a project repository made from the current template: Claude Code's trust question and its exact wording; whether Claude Code also asks to approve the project's hooks; Codex's trust question and its `/hooks` screen. Then confirm that a file appears in `ai-log/sessions/` with your prompts, and that pushing it gives a green check on GitHub.
+- [ ] The same on Windows, where the settings assume Python is installed and on the PATH.
+- [ ] `python3 --version` on a new Mac: does it offer the developer tools install as described?
 - [ ] Where usage is shown (Claude **Settings > Usage**; `/status` in Codex).
 
 ## Work in your project repository
