@@ -12,6 +12,8 @@ The screens are sketches drawn to match GitHub's layout and wording, with GitHub
 - [ ] Each TA can send organization invitations during section, as students submit their Canvas usernames (the guide now says the invitation comes as soon as the TA sends it), and someone will merge sandbox pull requests.
 - [ ] GitHub Desktop: sign-in path, **Clone a repository** dialog, **Fetch origin** / **Pull origin**, the **Repository** menu, the **Summary** box, **Commit to main**, **Push origin**. The sketches are from memory of the current app.
 
+- [x] Force pushes and deleting the main branch are blocked on every `earthsys115-w27-*` repository (organization rule, 13 Dec 2026), so project history and the AI session records cannot be rewritten.
+
 ## Get set up on GitHub
 
 Checked on 13 Dec 2026 against GitHub's live pages (signed out) and the screenshots in GitHub's own help pages: the organization page and its tabs, the repository page (tabs, the clock-icon **N Commits** link, folder icons), the file toolbar (**Preview / Code / Blame**, **Raw**, the pencil), the commits page, **Add file > Create new file**, the file-name box with **Cancel changes** and **Commit changes...**, the commit dialog's two radio options and the `<username>-patch-1` branch name, **Propose changes**, the **Compare & pull request** wording, and the 2FA path and button names. Still to check, because they need a signed-in or brand-new account:
@@ -48,5 +50,5 @@ Checked on 13 Dec 2026 against GitHub's live pages (signed out) and the screensh
 - [ ] Upload limit in the browser (the guide says 25 MB).
 - [ ] github.dev opens with the period key, and its commit button.
 - [ ] How the TAs switch access at each rotation (not yet automated; the TA tools need a rotate command).
-- [ ] Publishing: whether project repositories can publish their story from a private repository. That needs the organization's education upgrade; on the free plan the repositories must be public. Update the Phase 5 step to match.
+- [ ] Publishing from a private project repository (possible since the organization moved to GitHub Team on 13 Dec 2026): turn on Pages for one test project and confirm only signed-in members can see the story, or that it is public, whichever you want for the class.
 - [ ] The story address appears under **About** on the repository page (the TAs must add it there when they set up each repository).
