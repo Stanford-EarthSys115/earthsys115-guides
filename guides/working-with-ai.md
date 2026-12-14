@@ -9,7 +9,7 @@ logos: claude/openai
 
 There is no single right way to use an AI assistant on your project, and people in the same group can work differently. Pick the style below that fits you. Whichever you choose, three things stay the same:
 
-- **The work ends up in the repository.** Code in `4-analysis/code/`, data in `4-analysis/data/`, charts in `4-analysis/charts/`, text in `story.md` and `METHODS.md`. Nothing that matters lives only in a chat window or on your laptop.
+- **The work ends up in the repository.** Code in `4-analysis/code/`, data in `4-analysis/data/`, figures and the scripts that make them in `4-analysis/figures/`, text in `story.md` and `METHODS.md`. Nothing that matters lives only in a chat window or on your laptop.
 - **You check it, and say how.** Every number, chart and claim an assistant gives you gets checked, and the check goes in `AI_LOG.md`.
 - **Your group can see it.** Commits show what changed, session records in `ai-log/sessions/` show what was asked, and `AI_LOG.md` and `HANDOFF.md` say what to trust and what is left.
 
@@ -42,9 +42,9 @@ title: MATLAB: area_by_county.m
 - >: G = groupsummary(T, 'county', 'sum', 'area_m2');
 - *>: writetable(G, '4-analysis/data/area_by_county.csv');
 
-MATLAB works fine for the analysis (Stanford has a license). Keep the `.m` files in `4-analysis/code/`, and write every result the story needs to a CSV file in `4-analysis/data/`. The story's charts read CSV files, not MATLAB figures.
+MATLAB works fine for the analysis (Stanford has a license). Keep the `.m` files in `4-analysis/code/`, and save the results the story needs in `4-analysis/data/`, so the next group can use them without MATLAB. Figures made in MATLAB can go in the story too: see *Making figures* below.
 
-The same goes for R and for Python notebooks: the code in `code/`, the results as CSV in `data/`.
+The same goes for R and for Python notebooks: the code in `code/`, the results in `data/`.
 
 ::step
 do: Before you commit, ask for a review.
@@ -142,14 +142,69 @@ Give it the file the numbers come from, and ask it to keep every number unchange
 
 ## Making figures
 
+Good figures rarely come out right the first time. Here are three ways to get there, and they work well together: sketch first, try several versions, and finish by hand where it helps.
+
+Whichever you use, one rule holds: **the code that makes each figure goes in the repository**, in `4-analysis/figures/`, so the next group and the teaching team can see how it was made and make it again.
+
 ::step
-do: Ask for a chart file, not a picture.
+do: Sketch it on paper before you plot anything.
+photo: images/figure-sketch.jpg
+alt: A hand-drawn sketch of a four-panel figure: two time series with shaded ranges for two scenarios, and two contour plots, with axis labels, units and short notes on what each panel should show.
+caption: A sketch for a figure in a paper from the course instructor's lab: axes, units, which line is which, and the point of each panel, before any code.
+
+Decide what the figure has to show before you make it. Draw the axes, label them with units, and sketch the shapes you expect the data to take. One message per panel.
+
+Photograph the sketch and save it in `4-analysis/figures/sketches/`. Then give the photo to your assistant: "Write a script that makes this figure from `data/area_by_county.csv`."
+
+The sketch is also a check. If the real figure looks very different from what you expected, find out why before you trust it.
+
+::step
+do: Try several versions, then choose.
 app: terminal
 title: Terminal: claude
-- *>: > Copy 4-analysis/charts/net-benefit-by-tenth.json to rooftop-by-county.json. Point it at data/area_by_county.csv, one bar per county sorted by area, the largest county in token:accent and the rest in token:context.
-- >: Wrote 4-analysis/charts/rooftop-by-county.json
+- *>: > Make three versions of the county figure in 4-analysis/figures/drafts/: bars sorted by area, a map, and a dot plot of area per person. Same data and colors in all three.
+- >: Wrote drafts/county-bars.png, drafts/county-map.png, drafts/county-dots.png
 
-The story's figures are **a CSV file plus a chart file** in `4-analysis/charts/`, written in Vega-Lite. Never hand off a picture: the next group needs to restyle the chart and check its numbers. Start from the template's example closest to what you want. The template's `README.md` explains the color names.
+The same numbers can tell different stories depending on the kind of chart. An assistant makes trying alternatives cheap, so try a few. Put them side by side as a group and ask which one makes the main point clear in five seconds, and which still reads on a phone.
+
+Keep the winner, and note in `HANDOFF.md` what you tried and why you chose it.
+
+::step
+do: Make the final version with a script you keep.
+app: terminal
+title: Terminal: claude
+- *>: > Turn the bar version into 4-analysis/figures/rooftop_by_county.py. Say at the top what it reads, what it writes and how to run it. Save SVG and PNG.
+- $: python 4-analysis/figures/rooftop_by_county.py
+- >: wrote rooftop-by-county.svg and rooftop-by-county.png
+
+Give each figure its own short script, in Python, R or MATLAB, that reads the data and saves the figure. When the data change, run it again. The template has an example: `4-analysis/figures/latitude_bands.py`.
+
+::step
+do: Finish it by hand, if that helps.
+url: github.com/Stanford-EarthSys115/earthsys115-w27-p07/tree/main/4-analysis/figures
+- path: earthsys115-w27-p07 > 4-analysis > figures
+- file: sketches/ | the paper sketch
+- file: drafts/ | the versions you tried
+- file: rooftop_by_county.py | makes the figure
+- file: rooftop-by-county.svg | what the script made
+- *file: rooftop-by-county-final.svg | labels placed by hand
+- file: README.md | what was changed by hand
+
+Some finishing touches are quicker by hand: placing labels, adding an arrow or a note, tidying the layout. Open the SVG in Illustrator, Inkscape (free), Keynote or PowerPoint, and export the result.
+
+- **Hand edits change how a figure looks, never what it shows.** Do not move a bar, line or point, or retype a number.
+- Save the edited file next to the original, and write one line in `figures/README.md` saying what you changed by hand.
+- If the data change, the script runs again and the hand edits have to be redone. So keep them few.
+
+::step
+do: Put it in the story.
+url: github.com/Stanford-EarthSys115/earthsys115-w27-p07/blob/main/story.md
+- path: earthsys115-w27-p07 > story.md
+- *area: :::image // image: 4-analysis/figures/rooftop-by-county-final.png // alt: Bars for each county; Los Angeles has the most rooftop area // title: A few counties hold most of the rooftop area // // One or two sentences on what the reader should see. // :::
+
+A finished figure goes in with an `:::image` block. Write an `alt:` line describing it for readers who cannot see it.
+
+A chart that **changes as the reader scrolls**, or shows values when tapped, has to be a chart file instead: a small text file in `4-analysis/charts/`. Ask your assistant to copy the template's closest example and point it at your data. The template's `README.md` explains how.
 
 ::step
 do: Look at it in the story before you commit.
@@ -159,9 +214,7 @@ title: Terminal: earthsys115-w27-p07
 - >: Serving HTTP on :: port 8000 ...
 - >: Open http://localhost:8000 in your browser
 
-Add the chart to `story.md` (`chart: rooftop-by-county`), start a preview with the line shown, and open the page. Check that the chart shows what the sentence beside it says, and look at it on your phone too.
-
-If you made exploratory plots in Python or MATLAB along the way, that is fine. The finished figure still goes in as data plus a chart file.
+Start a preview with the line shown, and open the page. Check that the figure shows what the sentence beside it says. Then look at it on your phone: text that is readable on a laptop is often too small there, so make labels larger than feels necessary.
 
 ## Writing log entries
 

@@ -145,6 +145,9 @@
   // app: terminal draws a terminal window; app: desktop draws GitHub Desktop, with its
   // toolbar (repo:, branch:, and toolbar: for the third button, "*" to highlight it).
   function screen(set, ui) {
+    // photo: a real picture (a sketch, a finished figure) in place of a drawn screen; alt: describes it.
+    if (set.photo) return '<figure class="photo"><img src="' + esc(set.photo) + '" alt="' + esc(set.alt || "") + '" loading="lazy"></figure>' +
+      (set.caption ? '<p class="screen-caption">' + inline(set.caption) + "</p>" : "");
     var term = set.app === "terminal", desk = set.app === "desktop", dots = '<span class="dots"><i></i><i></i><i></i></span>';
     var top = term ? '<div class="chrome">' + dots + '<span class="ttl">' + esc(set.title || "Terminal") + "</span></div>"
       : desk ? '<div class="chrome">' + dots + '<span class="ttl">' + esc(set.title || "GitHub Desktop") + "</span></div>"
@@ -187,7 +190,7 @@
         var last = null;
         s.steps.forEach(function (st) {
           n++;
-          if (st.ui.length || st.set.url || st.set.app) last = { set: st.set, ui: st.ui.length ? st.ui : (last ? last.ui : []) };
+          if (st.ui.length || st.set.url || st.set.app || st.set.photo) last = { set: st.set, ui: st.ui.length ? st.ui : (last ? last.ui : []) };
           steps.push(last || { set: {}, ui: [] });
           html += '<li class="g-step" data-i="' + (steps.length - 1) + '"><span class="num">' + n + "</span>" +
             (st.set.do ? '<p class="do">' + inline(st.set.do) + "</p>" : "") + paras(st.text) +
