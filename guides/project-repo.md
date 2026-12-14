@@ -137,7 +137,7 @@ Examples of good and weak entries are in [the guide to working with an AI assist
 do: Before the deadline, commit everything.
 url: github.com/Stanford-EarthSys115/earthsys115-w27-p03
 - h: earthsys115-w27-p03
-- *banner: Phase 2 is due Wednesday at 5:00pm. What is on main then is what is graded and handed on.
+- *banner: Phase 3 is due Monday at 5:00pm. What is on main then is what is graded and handed on.
 - file: 2-literature/ | updated 3 hours ago
 - file: AI_LOG.md | updated 3 hours ago
 
