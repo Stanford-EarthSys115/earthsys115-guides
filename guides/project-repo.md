@@ -2,9 +2,8 @@
 title: Work in your project repository, and hand it on
 dek: How to add and change work in a project, what the teaching team sees, and what happens at each handoff.
 time: 15 minutes to read
-when: Before Phase 1 (Week 6)
+when: Lecture 6.1 (Tues Feb 9), the Week 6 discussion section, and every phase and handoff of the project
 status: draft
-logos: github
 ---
 
 Each project has its own repository in the class organization, made from the class template. The repository travels with the project: your group works in it for one phase, then hands it to the next group, who keep building in the same place.

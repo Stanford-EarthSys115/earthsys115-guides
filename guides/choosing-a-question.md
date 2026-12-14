@@ -1,8 +1,8 @@
 ---
 title: Choose a research question worth answering
 dek: Ask three things of every candidate question, in this order: would the answer matter, does it interest you, and can it be answered. The order is the point.
-time: 15 minutes to read; use it in each homework, the Week 4 question workshop, and Phase 1
-when: Week 4 section, and again in Phase 1
+time: 15 minutes to read
+when: Homework 1-4, the Week 4 discussion section (question workshop), Lecture 6.1 (Tues Feb 9), and Phase 1: Question
 status: draft
 ---
 

@@ -178,7 +178,8 @@
       }).join("") + "</p>";
     var html = '<header class="g-head">' + marks + '<p class="kicker"><a href="./">EarthSys 115 guides</a></p>' +
       "<h1>" + inline(m.title || "") + "</h1>" + (m.dek ? '<p class="dek">' + inline(m.dek) + "</p>" : "") +
-      '<p class="meta">' + [m.time ? "About " + esc(m.time) : "", m.when ? esc(m.when) : ""].filter(Boolean).join(" · ") + "</p>" +
+      (m.when ? '<p class="goes"><span>Goes with</span> ' + esc(m.when) + "</p>" : "") +
+      (m.time ? '<p class="meta">About ' + esc(m.time) + "</p>" : "") +
       (m.status === "draft" ? '<p class="draft">Draft for the teaching team to test. Screens are sketches, so button labels may differ slightly from what you see.</p>' : "") +
       "</header>";
     var n = 0, steps = [];

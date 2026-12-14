@@ -1,8 +1,8 @@
 ---
 title: Work on your project with an AI assistant
 dek: Three ways to work, depending on how much code you want to write yourself, and what every way has in common: the work lands in the repository, it is checked, and your group can pick it up.
-time: 20 minutes to read; come back to it in Phases 4 and 5
-when: Before Phase 4, after you have set up an assistant
+time: 20 minutes to read
+when: Lecture 7.2 (Thurs Feb 18), and Phases 3 to 5 of the project
 status: draft
 logos: claude/openai
 ---

@@ -2,7 +2,7 @@
 title: Get set up on GitHub
 dek: By the end you will have a GitHub account, be a member of the class organization, and have made your first change to a shared repository.
 time: 25 minutes
-when: Week 3 discussion section
+when: Week 3 discussion section (Jan 18-22)
 status: draft
 logos: github
 ---
