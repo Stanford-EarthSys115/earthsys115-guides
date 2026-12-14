@@ -200,7 +200,7 @@ Some finishing touches are quicker by hand: placing labels, adding an arrow or a
 do: Put it in the story.
 url: github.com/Stanford-EarthSys115/earthsys115-w27-p07/blob/main/story.md
 - path: earthsys115-w27-p07 > story.md
-- *area: :::image // image: 4-analysis/figures/rooftop-by-county-final.png // alt: Bars for each county; Los Angeles has the most rooftop area // title: A few counties hold most of the rooftop area // // One or two sentences on what the reader should see. // :::
+- *area: :::image // image: 4-analysis/figures/rooftop-by-county-final.png // alt: Bars for each county; Los Angeles has the most rooftop area // title: A few counties hold most of the rooftop area //  // One or two sentences on what the reader should see. // :::
 
 A finished figure goes in with an `:::image` block. Write an `alt:` line describing it for readers who cannot see it.
 
