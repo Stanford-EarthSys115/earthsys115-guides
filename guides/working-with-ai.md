@@ -9,7 +9,7 @@ logos: claude/openai
 
 There is no single right way to use an AI assistant on your project, and people in the same group can work differently. Pick the style below that fits you. Whichever you choose, three things stay the same:
 
-- **The work ends up in the repository.** Code in `4-analysis/code/`, data in `4-analysis/data/`, figures and the scripts that make them in `4-analysis/figures/`, text in `story.md` and `METHODS.md`. Nothing that matters lives only in a chat window or on your laptop.
+- **The work ends up in the repository.** Code in `4-analysis/code/`, data in `4-analysis/data/`, figures and the scripts that make them in `4-analysis/figures/`, the outline in `OUTLINE.md`, text in `story.md` and `METHODS.md`. Nothing that matters lives only in a chat window or on your laptop.
 - **You check it, and say how.** Every number, chart and claim an assistant gives you gets checked, and the check goes in `AI_LOG.md`.
 - **Your group can see it.** Commits show what changed, session records in `ai-log/sessions/` show what was asked, and `AI_LOG.md` and `HANDOFF.md` say what to trust and what is left.
 
@@ -125,21 +125,6 @@ Download the result, save the code as a `.py` file, and upload both in GitHub (*
 
 The chat is not recorded automatically, so the log entry matters more here. Paste in the prompts that produced the result, or a link to the chat if the app lets you share one with classmates, and say how you checked it.
 
-## Writing text with an assistant
-
-::step
-do: Write the point yourself, then let the assistant tighten it.
-url: claude.ai
-- h: New chat
-- *area: Here is a paragraph from our story and our summary_stats.csv. Tighten the paragraph to about 60 words for a general reader. Keep every number exactly as it is in the CSV. Mark any sentence the CSV does not support.
-
-Draft the main point of each paragraph yourself, in plain words. An assistant is good at making a paragraph shorter and clearer, and bad at knowing what your results mean.
-
-Give it the file the numbers come from, and ask it to keep every number unchanged and flag anything unsupported. Then check each number in the new version against the file yourself.
-
-- **Never let it add a citation** you have not opened. Ask it to point out where a citation is needed, and find the source yourself.
-- For `METHODS.md`, the same rule: it can tidy what you wrote, not tell you what you did.
-
 ## Making figures
 
 Good figures rarely come out right the first time. Here are three ways to get there, and they work well together: sketch first, try several versions, and finish by hand where it helps.
@@ -215,6 +200,67 @@ title: Terminal: earthsys115-w27-p07
 - >: Open http://localhost:8000 in your browser
 
 Start a preview with the line shown, and open the page. Check that the figure shows what the sentence beside it says. Then look at it on your phone: text that is readable on a laptop is often too small there, so make labels larger than feels necessary.
+
+## Writing the story
+
+Writing goes better in two passes: first work out what you want to say, then say it. The first pass is yours; an assistant helps most in the second.
+
+::step
+do: Outline first, on paper or in a blank document.
+url: github.com/Stanford-EarthSys115/earthsys115-w27-p07/blob/main/OUTLINE.md
+- path: earthsys115-w27-p07 > OUTLINE.md
+- h: Why was this worth doing?
+- small: What does a reader need to know first?
+- small: What was not known, and why was it worth knowing?
+- small: What did we do?
+- small: What did we find? (plainly, numbers first)
+- small: What does it mean, or what could it mean?
+- *small: Summary (write this last)
+
+Before writing a sentence of the story, answer these questions in short notes, in order. The first three are your opening: why it matters, the background a reader needs, and what was not known and why it was worth knowing. Then a few lines on what you did, what you found, and what it means.
+
+Do it on paper or in a blank document, without an assistant. This is the thinking, and it should be yours. Put it in `OUTLINE.md`, or photograph the page into it. The template's `OUTLINE.md` is the outline behind the example story.
+
+::step
+do: State the findings plainly before you interpret them.
+url: github.com/Stanford-EarthSys115/earthsys115-w27-p07/blob/main/OUTLINE.md
+- path: earthsys115-w27-p07 > OUTLINE.md
+- *area: ## What did we find? // 1. Benefits exceed costs on 60 percent of the land studied. // 2. 86 percent of the best tenth lies north of 38° N. //  // ## What does it mean? // Choosing sites this way could multiply what treatment returns.
+
+Write the results first as plain facts, with their numbers, the way someone else would report them. Then, separately, what they mean or could mean, and what they do not tell you.
+
+Keeping the two apart makes it easy for a reader to see which claims rest on the data and which are your reading of it. It also keeps you honest when a result is not what you hoped.
+
+::step
+do: Plan the story from the outline.
+url: github.com/Stanford-EarthSys115/earthsys115-w27-p07/blob/main/OUTLINE.md
+- path: earthsys115-w27-p07 > OUTLINE.md
+- *area: Opening paragraphs: why it matters, what was not known // Map, scrolling: what we did, findings 1-3 // "Why the north?": what it means // "What this does not tell you": limits
+
+Decide which part of the story answers each question, and which figure goes with it. Then write, one part at a time.
+
+You can ask an assistant to read your outline and say what a reader would find missing or unclear. Ask it to question the outline, not to rewrite it.
+
+::step
+do: Draft each paragraph yourself, then let the assistant tighten it.
+url: claude.ai
+- h: New chat
+- *area: Here is a paragraph from our story and our summary_stats.csv. Tighten the paragraph to about 60 words for a general reader. Keep every number exactly as it is in the CSV. Mark any sentence the CSV does not support.
+
+An assistant is good at making a paragraph shorter and clearer, and bad at knowing what your results mean. Give it the file the numbers come from, ask it to keep every number unchanged and to flag anything unsupported. Then check each number in the new version against the file yourself.
+
+- **Never let it add a citation** you have not opened. Ask it to point out where a citation is needed, and find the source yourself.
+- For `METHODS.md`, the same rule: it can tidy what you wrote, not tell you what you did.
+
+::step
+do: Last, circle back for the summary, headline and dek.
+url: github.com/Stanford-EarthSys115/earthsys115-w27-p07/blob/main/story.md
+- path: earthsys115-w27-p07 > story.md
+- *area: title: The best places to fight fire before it starts // dek: Clearing wildfire fuels pays for itself on 60 percent of California's fire-prone land. But the biggest returns are packed into a tenth of it, mostly in the north, and the reason is smoke.
+
+When the story is drafted, write a summary of about 150 words at the end of `OUTLINE.md`: a small version of the whole story, a sentence or two for each question. Then cut it down to the headline and the one- or two-sentence dek at the top of `story.md`.
+
+Writing these last means they describe the story you wrote, not the one you planned.
 
 ## Writing log entries
 
