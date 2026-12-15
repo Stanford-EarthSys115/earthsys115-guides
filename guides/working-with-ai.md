@@ -4,6 +4,7 @@ dek: Three ways to work, depending on how much code you want to write yourself, 
 time: 20 minutes to read
 when: Lecture 7.2 (Thurs Feb 18), and Phases 3 to 5 of the project
 status: draft
+type: technical
 logos: claude/openai
 ---
 

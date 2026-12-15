@@ -176,11 +176,11 @@
           return '<span class="b-mark b-' + k + '" role="img" aria-label="' + NAMES[k] + '"></span>';
         }).join('<span class="b-or" aria-label="or">/</span>');
       }).join("") + "</p>";
-    var html = '<header class="g-head">' + marks + '<p class="kicker"><a href="./">EarthSys 115 guides</a></p>' +
+    var html = '<header class="g-head">' + marks + '<p class="kicker"><a href="./">EarthSys 115 · ' + ({ research: "Research guide", activity: "Activity guide", technical: "Technical guide" }[m.type] || "Guide") + '</a></p>' +
       "<h1>" + inline(m.title || "") + "</h1>" + (m.dek ? '<p class="dek">' + inline(m.dek) + "</p>" : "") +
       (m.when ? '<p class="goes"><span>Goes with</span> ' + esc(m.when) + "</p>" : "") +
       (m.time ? '<p class="meta">About ' + esc(m.time) + "</p>" : "") +
-      (m.status === "draft" ? '<p class="draft">Draft for the teaching team to test. Screens are sketches, so button labels may differ slightly from what you see.</p>' : "") +
+      (m.status === "draft" ? '<p class="draft">' + (m.type === "technical" || !m.type ? "Draft for the teaching team to test. Screens are sketches, so button labels may differ slightly from what you see." : "Draft for the teaching team to review.") + '</p>' : "") +
       "</header>";
     var n = 0, steps = [];
     g.sections.forEach(function (s) {

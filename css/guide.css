@@ -92,6 +92,8 @@ code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-si
 /* Index */
 .g-list { list-style: none; padding: 0; margin: var(--s-8) 0; }
 .g-list li { padding: var(--s-4) 0; border-top: 1px solid var(--rule); }
+.g-group { font-family: var(--font-display); font-weight: 800; font-size: var(--t-xl); line-height: 1.15; margin: var(--s-12) 0 var(--s-1); }
+.g-group-dek { color: var(--ink-2); margin: 0 0 var(--s-4); }
 .g-list a { font-family: var(--font-display); font-weight: 800; font-size: var(--t-lg); text-decoration: none; color: var(--ink); }
 .g-list a:hover { color: var(--accent); }
 .g-list p { margin: var(--s-1) 0 0; color: var(--ink-2); }

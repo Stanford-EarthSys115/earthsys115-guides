@@ -4,6 +4,7 @@ dek: Stanford gives every student free accounts with Claude and with ChatGPT. He
 time: 15 minutes, plus a wait for your account
 when: Week 3 discussion section (Jan 18-22); you will need it from Phase 2 on
 status: draft
+type: technical
 logos: claude/openai
 ---
 

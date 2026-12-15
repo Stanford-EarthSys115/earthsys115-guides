@@ -4,6 +4,7 @@ dek: By the end you will have a GitHub account, be a member of the class organiz
 time: 25 minutes
 when: Week 3 discussion section (Jan 18-22)
 status: draft
+type: technical
 logos: github
 ---
 
