@@ -8,7 +8,7 @@
  * Set up once: run setup() from the editor, then Deploy > New deployment >
  * Web app, "Execute as: Me", "Who has access: Anyone". See README.md.
  */
-var HEAD = ["time", "exercise", "sunet", "a", "b", "c"];
+var HEAD = ["time", "exercise", "sunet", "a", "b", "c", "text"];
 var FIELDS = ["a", "b", "c"];
 
 function setup() {
@@ -57,11 +57,16 @@ function doPost(e) {
       else if (typeof v === "string" && v) { row.push("'" + v.replace(/[\u0000-\u001f]/g, "").slice(0, 60)); any = true; }
       else row.push("");
     });
+    // a written answer (for open questions): kept in the sheet, never sent back to a page
+    var text = typeof b.text === "string" ? b.text.replace(/[\u0000-\u0008\u000b-\u001f]/g, "").trim().slice(0, 1000) : "";
+    row.push(text ? "'" + text : "");
+    if (text) any = true;
     if (!any) return out({error: "Enter at least one answer."});
     var lock = LockService.getScriptLock();
     lock.waitLock(20000);
     try {
       var sh = SpreadsheetApp.getActive().getSheetByName("answers");
+      if (sh.getRange(1, 7).getValue() === "") sh.getRange(1, 7).setValue("text");
       var data = sh.getDataRange().getValues(), at = -1;
       for (var i = 1; i < data.length; i++) if (String(data[i][1]) === q && String(data[i][2]) === id) { at = i + 1; break; }
       if (at > 0) sh.getRange(at, 1, 1, row.length).setValues([row]);

@@ -31,9 +31,14 @@
      "unit": "dollars",
      "hint": "You can type 2.5 billion or 2.5e9",
      "min": 0
+    },
+    {
+     "id": "c",
+     "kind": "text",
+     "label": "c. What would need to be true to make putting a data center in space a good idea?",
+     "hint": "A sentence or two. Your instructor sees this; the class does not."
     }
-   ],
-   "after": "c. What would need to be true to make putting a data center in space a good idea? We will talk about this one together."
+   ]
   },
   {
    "id": "1.2",

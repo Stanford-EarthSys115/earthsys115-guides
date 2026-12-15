@@ -4,11 +4,11 @@
 //   node tools/boe-dev.js          then open http://localhost:8115/boe.html
 const http = require("http"), fs = require("fs"), path = require("path"), vm = require("vm");
 const root = path.join(__dirname, "..");
-const rows = [["time", "exercise", "sunet", "a", "b", "c"]];
+const rows = [["time", "exercise", "sunet", "a", "b", "c", ""]];
 const props = {BOE_KEY: "dev"}, cache = {};
 const sheet = {
   getDataRange: () => ({getValues: () => rows.map(r => r.map(v => (typeof v === "string" && v[0] === "'" ? v.slice(1) : v)))}),
-  getRange: (r, c, n, w) => ({setValues: v => { rows[r - 1] = v[0]; }}),
+  getRange: (r, c, n, w) => ({setValues: v => { rows[r - 1] = v[0]; }, getValue: () => rows[r - 1][c - 1], setValue: v => { rows[r - 1][c - 1] = v; }}),
   appendRow: r => rows.push(r), getLastRow: () => rows.length, setFrozenRows() {},
 };
 const ctx = vm.createContext({
@@ -29,6 +29,10 @@ http.createServer((req, res) => {
     let s = ""; req.on("data", c => (s += c));
     return req.on("end", () => res.end(ctx.doPost({postData: {contents: s}})));
   }
+  if (u.pathname === "/boe/exercises.json") {   // local preview never talks to the real sheet
+    const j = JSON.parse(fs.readFileSync(path.join(root, "boe/exercises.json"), "utf8")); j.api = "";
+    res.setHeader("Content-Type", "application/json; charset=utf-8"); return res.end(JSON.stringify(j));
+  }
   let f = path.join(root, decodeURIComponent(u.pathname));
   if (!f.startsWith(root)) { res.statusCode = 403; return res.end(); }
   fs.readFile(f, (e, b) => {
@@ -36,4 +40,4 @@ http.createServer((req, res) => {
     res.setHeader("Content-Type", (types[path.extname(f)] || "application/octet-stream") + "; charset=utf-8");
     res.end(b);
   });
-}).listen(process.env.PORT || 8115, () => console.log("http://localhost:" + (process.env.PORT || 8115) + "/boe.html"));
+}).on("request", () => {}).listen(process.env.PORT || 8115, () => console.log("http://localhost:" + (process.env.PORT || 8115) + "/boe.html"));

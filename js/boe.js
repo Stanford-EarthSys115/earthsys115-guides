@@ -152,6 +152,12 @@
         box.appendChild(el("div", {class: "b-row"}, [inp, fd.unit ? el("span", {class: "b-unit", text: fd.unit}) : null]));
         if (fd.hint) box.appendChild(el("p", {class: "b-hint", text: fd.hint}));
         box.appendChild(read);
+      } else if (fd.kind === "text") {
+        var ta = el("textarea", {id: "f-" + fd.id, rows: "4", maxlength: "1000"});
+        if (mine.answers && mine.answers[fd.id] !== undefined) ta.value = mine.answers[fd.id];
+        box.appendChild(el("label", {for: "f-" + fd.id, text: fd.label}));
+        box.appendChild(ta);
+        if (fd.hint) box.appendChild(el("p", {class: "b-hint", text: fd.hint}));
       } else {
         box.appendChild(el("p", {class: "lab", text: fd.label}));
         var opts = el("div", {class: "b-opts", role: "radiogroup"});
@@ -173,7 +179,7 @@
     f.appendChild(btn); f.appendChild(msg);
     f.addEventListener("submit", function (ev) {
       ev.preventDefault();
-      var answers = {}, shown = {}, bad = null;
+      var answers = {}, shown = {}, bad = null, written = "";
       EX.fields.forEach(function (fd) {
         if (fd.kind === "number") {
           var raw = document.getElementById("f-" + fd.id).value;
@@ -181,17 +187,20 @@
           var n = readNumber(raw);
           if (isNaN(n)) bad = "We cannot read “" + raw + "” as a number.";
           answers[fd.id] = n; shown[fd.id] = raw;
+        } else if (fd.kind === "text") {
+          written = document.getElementById("f-" + fd.id).value.trim();
+          if (written) shown[fd.id] = written;
         } else {
           var c = f.querySelector('input[name="f-' + fd.id + '"]:checked');
           if (c) { answers[fd.id] = c.value; shown[fd.id] = c.value; }
         }
       });
-      if (!bad && !Object.keys(answers).length) bad = "Enter at least one answer.";
+      if (!bad && !Object.keys(answers).length && !written) bad = "Enter at least one answer.";
       if (bad) { msg.className = "b-msg err"; msg.textContent = bad; return; }
       var id = cleanId(document.getElementById("f-id").value);
       if (!id) { msg.className = "b-msg err"; msg.textContent = "Enter your SUNet ID (the part of your Stanford email before the @)."; return; }
       btn.disabled = true; msg.className = "b-msg"; msg.textContent = "Sending...";
-      api("POST", {q: Q, id: id, answers: answers}).then(function (j) {
+      api("POST", {q: Q, id: id, answers: answers, text: written}).then(function (j) {
         sunet(id); saved({answers: shown, values: answers});
         last = null; results(j); admin(j);
         msg.className = "b-msg ok"; msg.textContent = "Your answer is in. You can change it until the exercise closes.";
@@ -229,6 +238,7 @@
     var mine = (saved() || {}).values || {};
     EX.fields.forEach(function (fd, i) {
       var color = SPECTRAL[(DEF.exercises.indexOf(EX) + i) % SPECTRAL.length];
+      if (fd.kind === "text") return;
       var box = el("div", {class: "b-chart"});
       box.appendChild(el("h3", {text: fd.label.replace(/^[a-c]\.\s*/, "")}));
       var d = j.results[fd.id];

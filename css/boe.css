@@ -17,7 +17,8 @@
 .b-field > label, .b-field > .lab { display: block; font-family: var(--font-display); font-weight: 600; margin-bottom: var(--s-2); }
 .b-row { display: flex; align-items: baseline; gap: var(--s-3); flex-wrap: wrap; }
 .b-form input[type=text] { font: inherit; font-family: var(--font-display); font-size: var(--t-lg); padding: 0.35em 0.6em; border: 1px solid var(--muted); border-radius: var(--radius, 4px); width: 12rem; max-width: 100%; background: var(--bg); color: var(--ink); }
-.b-form input[type=text]:focus { outline: 2px solid var(--accent-2); outline-offset: 1px; }
+.b-form textarea { font: inherit; font-size: var(--t-base, 1rem); line-height: 1.4; padding: 0.5em 0.6em; border: 1px solid var(--muted); border-radius: var(--radius, 4px); width: 100%; box-sizing: border-box; background: var(--bg); color: var(--ink); resize: vertical; }
+.b-form input[type=text]:focus, .b-form textarea:focus { outline: 2px solid var(--accent-2); outline-offset: 1px; }
 .b-unit { font-family: var(--font-display); color: var(--ink-2); }
 .b-hint, .b-read { font-family: var(--font-display); font-size: var(--t-sm); color: var(--muted); margin: var(--s-1) 0 0; }
 .b-read { color: var(--ink-2); min-height: 1.3em; }
