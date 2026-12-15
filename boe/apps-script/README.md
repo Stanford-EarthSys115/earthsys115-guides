@@ -1,0 +1,23 @@
+# Back-of-envelope answer log (Google Sheet)
+
+The exercise pages (`boe.html`) are static pages on the guides site. A static page cannot save anything, so each answer is sent to a small Google Apps Script attached to a Google Sheet in the instructor's Stanford Google account. The sheet is the record: one row per student per exercise (time, exercise, SUNet ID, answers), plus a `participation` tab that counts answers per student per exercise. SUNet IDs stay in the sheet and are never sent back to a page.
+
+## Set up (once, about five minutes)
+
+1. Signed in to Google with your Stanford account, make a new Google Sheet. Name it something like "EarthSys 115 W27 back-of-envelope".
+2. In the sheet: Extensions > Apps Script. Delete what is in the editor and paste in all of `Code.gs` from this folder. Save.
+3. In the editor's function menu choose `setup` and click Run. Approve the permission prompt (the script asks to edit this spreadsheet). Then open View > Execution log (or "Executions") and copy the line "Instructor key: ...".
+4. Click Deploy > New deployment. Type: Web app. Execute as: Me. Who has access: Anyone. Click Deploy and copy the Web app URL (it ends in `/exec`).
+5. Put that URL in `boe/exercises.json` as the value of `"api"`, commit and push.
+
+If you later change `Code.gs`, use Deploy > Manage deployments > Edit > Version: New version, so the URL stays the same.
+
+## In class
+
+- Students open the page for the day, enter their SUNet ID and their answers, and see the class's answers once they have submitted. They can change an answer until you close the exercise; the sheet keeps their latest one.
+- On any exercise page click "Instructor" at the bottom and enter the key. You can close or reopen the exercise, show the answers to everyone, and open the classroom view for the projector.
+- To clear test answers, delete their rows in the `answers` tab.
+
+## Try it without Google
+
+`node tools/boe-dev.js` runs these pages on your own machine against a stand-in for the sheet (instructor key `dev`). It only does so while `"api"` in `exercises.json` is empty.

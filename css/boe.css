@@ -1,0 +1,57 @@
+/* Back-of-envelope exercise pages. Colors and type come from design.css; layout follows the guides. */
+.b-wrap { max-width: var(--measure); margin-inline: auto; }
+.b-list { list-style: none; padding: 0; margin: var(--s-6) 0 0; }
+.b-list li { border-top: 1px solid var(--rule); padding: var(--s-3) 0; display: grid; grid-template-columns: 3.2rem 1fr; gap: var(--s-3); align-items: baseline; }
+.b-list .num { font-family: var(--font-display); font-weight: 800; color: var(--accent); }
+.b-list a { font-family: var(--font-display); font-weight: 600; color: var(--ink); text-decoration: none; }
+.b-list a:hover { color: var(--link); text-decoration: underline; text-underline-offset: 0.15em; }
+.b-list p { margin: 0; font-family: var(--font-display); font-size: var(--t-sm); color: var(--ink-2); }
+
+.b-prompt p { font-size: var(--t-lg); line-height: 1.45; margin: 0 0 var(--s-4); }
+.b-given { border-left: 3px solid var(--rule); padding: var(--s-1) 0 var(--s-1) var(--s-4); margin: var(--s-4) 0; font-family: var(--font-display); font-size: var(--t-sm); color: var(--ink-2); }
+.b-given p { margin: 0 0 var(--s-1); }
+.b-given a { color: var(--link); }
+
+.b-form { margin-top: var(--s-8); border-top: 2px solid var(--ink); padding-top: var(--s-4); }
+.b-field { margin: 0 0 var(--s-6); }
+.b-field > label, .b-field > .lab { display: block; font-family: var(--font-display); font-weight: 600; margin-bottom: var(--s-2); }
+.b-row { display: flex; align-items: baseline; gap: var(--s-3); flex-wrap: wrap; }
+.b-form input[type=text] { font: inherit; font-family: var(--font-display); font-size: var(--t-lg); padding: 0.35em 0.6em; border: 1px solid var(--muted); border-radius: var(--radius, 4px); width: 12rem; max-width: 100%; background: var(--bg); color: var(--ink); }
+.b-form input[type=text]:focus { outline: 2px solid var(--accent-2); outline-offset: 1px; }
+.b-unit { font-family: var(--font-display); color: var(--ink-2); }
+.b-hint, .b-read { font-family: var(--font-display); font-size: var(--t-sm); color: var(--muted); margin: var(--s-1) 0 0; }
+.b-read { color: var(--ink-2); min-height: 1.3em; }
+.b-opts { display: flex; flex-direction: column; gap: var(--s-2); }
+.b-opts label { font-family: var(--font-display); display: flex; gap: 0.6em; align-items: baseline; cursor: pointer; }
+.b-btn { font: inherit; font-family: var(--font-display); font-weight: 600; padding: 0.55em 1.3em; border: 0; border-radius: var(--radius, 4px); background: var(--ink); color: var(--bg); cursor: pointer; }
+.b-btn:disabled { background: var(--context); cursor: default; }
+.b-btn.quiet { background: none; color: var(--ink); border: 1px solid var(--rule); font-weight: 400; padding: 0.35em 0.9em; font-size: var(--t-sm); }
+.b-msg { font-family: var(--font-display); font-size: var(--t-sm); margin: var(--s-3) 0 0; min-height: 1.4em; }
+.b-msg.err { color: var(--neg-text); }
+.b-msg.ok { color: var(--ink-2); }
+
+.b-results { margin-top: var(--s-12); }
+.b-results h2 { font-family: var(--font-display); font-weight: 800; font-size: var(--t-xl); margin: 0 0 var(--s-1); }
+.b-count { font-family: var(--font-display); font-size: var(--t-sm); color: var(--ink-2); margin: 0 0 var(--s-6); }
+.b-chart { margin: 0 0 var(--s-8); }
+.b-chart h3 { font-family: var(--font-display); font-weight: 600; font-size: var(--t-base, 1rem); margin: 0; }
+.b-chart .sub { font-family: var(--font-display); font-size: var(--t-sm); color: var(--muted); margin: 0 0 var(--s-2); }
+.b-chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.b-chart text { font-family: var(--font-display); font-size: 12px; fill: var(--ink-2); }
+.b-chart .tick { fill: var(--muted); }
+.b-chart .strong { font-weight: 600; fill: var(--ink); }
+.b-wait { font-family: var(--font-display); color: var(--ink-2); border-left: 3px solid var(--rule); padding-left: var(--s-4); }
+
+.b-admin { margin-top: var(--s-12); padding: var(--s-4); background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius, 4px); font-family: var(--font-display); font-size: var(--t-sm); }
+.b-admin .b-row { gap: var(--s-2); margin-top: var(--s-2); }
+.g-foot a, .g-foot button { color: var(--ink-2); }
+.linklike { background: none; border: 0; padding: 0; font: inherit; text-decoration: underline; text-underline-offset: 0.15em; cursor: pointer; }
+
+/* On the classroom screen: the question and the answers, large, nothing to type. */
+body.board .b-form, body.board .g-foot, body.board .marks, body.board .b-given { display: none; }
+body.board .b-wrap, body.board .g-head { max-width: 72rem; }
+body.board .g-head { padding-top: var(--s-6); }
+body.board .g-head h1 { font-size: var(--t-xl); }
+body.board .b-prompt p { font-size: var(--t-base, 1rem); }
+body.board .b-results { margin-top: var(--s-6); }
+body.board .b-chart text { font-size: 15px; }

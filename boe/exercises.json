@@ -1,0 +1,270 @@
+{
+ "term": "w27",
+ "api": "",
+ "exercises": [
+  {
+   "id": "1.1",
+   "lecture": "1.1 Setting the table",
+   "date": "Tues Jan 5",
+   "title": "Doughnuts for a light bulb",
+   "prompt": [
+    "How many doughnuts would you need to supply the energy to keep a 60 watt light bulb burning for 24 hours?"
+   ],
+   "given": [
+    "1 kilowatt-hour = roughly 860 Calories"
+   ],
+   "fields": [
+    {
+     "id": "a",
+     "kind": "number",
+     "label": "Number of doughnuts",
+     "unit": "doughnuts",
+     "hint": "Rounded to the nearest doughnut",
+     "min": 0
+    }
+   ]
+  },
+  {
+   "id": "1.2",
+   "lecture": "1.2 Electrifying modern civilization",
+   "date": "Thurs Jan 7",
+   "title": "Showers and large language models",
+   "prompt": [
+    "How does the water you use to shower compare to the water footprint of your use of large language models?",
+    "The LLM footprint includes both direct data center cooling and the water used to generate the electricity that powers the computation."
+   ],
+   "sources": [
+    {
+     "text": "Water Usage Effectiveness of data centers",
+     "url": "https://t.ly/oh3Hb"
+    },
+    {
+     "text": "Water consumption factors (not withdrawals) for U.S. electricity",
+     "url": "https://t.ly/wMg3h"
+    }
+   ],
+   "fields": [
+    {
+     "id": "a",
+     "kind": "number",
+     "label": "a. Ratio of shower water to LLM water",
+     "unit": "times",
+     "hint": "For example, 50 means your showers use 50 times the water of your LLM use",
+     "min": 0
+    },
+    {
+     "id": "b",
+     "kind": "choice",
+     "label": "b. How would a shift to 100% solar and wind electricity affect this ratio?",
+     "options": [
+      "The ratio would go up",
+      "The ratio would stay about the same",
+      "The ratio would go down"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2.1",
+   "lecture": "2.1 Protecting the oceans",
+   "date": "Tues Jan 12",
+   "status": "draft",
+   "note": "This is last year's exercise on forests. It will be replaced when the lecture on the oceans is written.",
+   "title": "A hectare of forest beside a coffee farm",
+   "prompt": [
+    "Being adjacent to forest increases the yield of coffee crops by about 10% by providing natural habitat for pollinators.",
+    "If the forest needs to be at least 100 m wide and the crops within 100 m of the forest to benefit, what is the annual value to the farmer of preserving a hectare of forest next to their coffee farm?"
+   ],
+   "given": [
+    "1 hectare is 100 m by 100 m"
+   ],
+   "fields": [
+    {
+     "id": "a",
+     "kind": "number",
+     "label": "a. Annual value of preserving the hectare of forest",
+     "unit": "dollars per hectare per year",
+     "min": 0
+    },
+    {
+     "id": "b",
+     "kind": "choice",
+     "label": "b. If the value of the timber is 100 times more than the annual value of the yield boost, should the forest be cleared?",
+     "options": [
+      "Yes",
+      "No"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2.2",
+   "lecture": "2.2 Surviving heat",
+   "date": "Thurs Jan 14",
+   "title": "A more efficient air conditioner",
+   "prompt": [
+    "A higher-efficiency air conditioner costs $2,000 more upfront and uses 20% less electricity than the base model's 4,000 kWh/year."
+   ],
+   "fields": [
+    {
+     "id": "a",
+     "kind": "number",
+     "label": "a. How expensive would electricity need to be to pay back the extra cost in less than 7 years?",
+     "unit": "$/kWh",
+     "min": 0
+    },
+    {
+     "id": "b",
+     "kind": "number",
+     "label": "b. Given the same assumptions (including electricity price), what would the payback time be if A/C usage doubled?",
+     "unit": "years",
+     "min": 0
+    }
+   ]
+  },
+  {
+   "id": "3.1",
+   "lecture": "3.1 Transporting people and stuff",
+   "date": "Tues Jan 19",
+   "title": "A gas station on I-80",
+   "prompt": [
+    "A gas station along I-80 in Nevada sells 8,000 gallons of fuel per day, and 1,200 customers visit the store each day and spend an average of $6 each."
+   ],
+   "fields": [
+    {
+     "id": "a",
+     "kind": "number",
+     "label": "a. If the profit margins are $0.10/gal for fuel and 35% for retail sales, what share of a gas station's revenue is from selling fuel?",
+     "unit": "%",
+     "min": 0,
+     "max": 100
+    },
+    {
+     "id": "b",
+     "kind": "number",
+     "label": "b. How much do you think the total revenues of the station would change if 50% of all vehicles become EVs? Assume no charging is available at this station (it can easily cost $1M to add fast chargers).",
+     "unit": "%",
+     "hint": "Negative if a decrease, positive if an increase",
+     "min": -100
+    }
+   ]
+  },
+  {
+   "id": "3.2",
+   "lecture": "3.2 Feeding ourselves",
+   "date": "Thurs Jan 21",
+   "title": "Why not grow our food indoors?",
+   "prompt": [
+    "What would the building footprint be to grow enough wheat to feed a city of 1 million people if the building was as tall as Salesforce Tower (61 stories)?",
+    "Assume we'll get 100% of daily calories from wheat (boring, I know)."
+   ],
+   "given": [
+    "Things you need to know: caloric requirement (cal/person), energy density of wheat (cal/kg), wheat yield (kg/area), light energy required (power/area), electrical energy per unit light energy"
+   ],
+   "fields": [
+    {
+     "id": "a",
+     "kind": "number",
+     "label": "a. Building footprint",
+     "unit": "km²",
+     "min": 0
+    },
+    {
+     "id": "b",
+     "kind": "number",
+     "label": "b. How much electrical power would the building require at any given time?",
+     "unit": "gigawatts",
+     "min": 0
+    },
+    {
+     "id": "c",
+     "kind": "choice",
+     "label": "c. Which of these seems the bigger barrier?",
+     "options": [
+      "Area",
+      "Power"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4.1",
+   "lecture": "4.1 Protecting against floods",
+   "date": "Tues Jan 26",
+   "title": "A seawall for 1,000 homes",
+   "prompt": [
+    "A coastal community that includes 1,000 homes each with an average value of $1 million faces a 1% annual probability of a flood that would cause 50% damage.",
+    "A seawall costing $300 million would eliminate the risk for 30 years."
+   ],
+   "given": [
+    "Assume no discounting and no growth in risk"
+   ],
+   "fields": [
+    {
+     "id": "a",
+     "kind": "number",
+     "label": "a. What is the expected economic loss over 30 years?",
+     "unit": "dollars",
+     "hint": "You can type 2.5 million or 2.5e6",
+     "min": 0
+    },
+    {
+     "id": "b",
+     "kind": "choice",
+     "label": "b. Should the community build the seawall?",
+     "options": [
+      "Yes",
+      "No"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4.2",
+   "lecture": "4.2 Making stuff",
+   "date": "Thurs Jan 28",
+   "title": "Less cement in the concrete",
+   "prompt": [
+    "Assume concrete represents 6% of the total cost of a new apartment building, that cement accounts for 15% of concrete by mass, and that 0.9 tons of CO₂ are emitted per 1 ton of cement produced.",
+    "The other 85% of the concrete (aggregate and water) costs an average of $20/ton and cement costs $140/ton."
+   ],
+   "fields": [
+    {
+     "id": "a",
+     "kind": "number",
+     "label": "What is the cost per ton of CO₂ emissions avoided by reducing the quantity of cement per ton of concrete by 10%?",
+     "unit": "dollars per ton of CO₂ avoided"
+    }
+   ]
+  },
+  {
+   "id": "5.1",
+   "lecture": "5.1 Living with wildfire",
+   "date": "Tues Feb 2",
+   "title": "Homes or health",
+   "prompt": [
+    "The value of statistical life (VSL) we typically apply in the U.S. is $7-13M (it varies across different government groups).",
+    "You have a choice to (1) protect an evacuated neighborhood of 100 homes, each valued at $1M, from complete destruction by a wildfire, or (2) put out a fire whose smoke will increase daily mortality rates in a downwind city of 1M people by 3% for a week. The baseline daily death rate is 0.02%."
+   ],
+   "fields": [
+    {
+     "id": "a",
+     "kind": "number",
+     "label": "a. What value of statistical life would make the economic impacts of your choice a toss-up (the same)?",
+     "unit": "dollars per life",
+     "hint": "You can type 2.5 million or 2.5e6",
+     "min": 0
+    },
+    {
+     "id": "b",
+     "kind": "choice",
+     "label": "b. Which would you choose?",
+     "options": [
+      "1 (homes)",
+      "2 (human health)"
+     ]
+    }
+   ]
+  }
+ ]
+}
