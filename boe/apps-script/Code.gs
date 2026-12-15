@@ -75,12 +75,24 @@ function doPost(e) {
       for (var i = 1; i < data.length; i++) if (String(data[i][1]) === q && String(data[i][2]) === id) { at = i + 1; break; }
       if (at > 0) sh.getRange(at, 1, 1, row.length).setValues([row]);
       else sh.appendRow(row);
+      exerciseTab(q);
     } finally { lock.releaseLock(); }
     CacheService.getScriptCache().remove("t:" + q);
     var v = view(q, id, false);
     v.ok = true;
     return out(v);
   } catch (err) { return out({error: "Something went wrong saving that. Try again."}); }
+}
+
+// A tab for each exercise, made when its first answer arrives. It is a live view of that exercise's
+// rows in "answers" (the one place answers are stored), so edit or delete rows there, not here.
+function exerciseTab(q) {
+  var ss = SpreadsheetApp.getActive();
+  if (ss.getSheetByName(q)) return;
+  var t = ss.insertSheet(q, ss.getNumSheets());
+  t.getRange(1, 1, 1, HEAD.length).setValues([HEAD]); t.setFrozenRows(1);
+  t.getRange("A2").setFormula('=IFERROR(FILTER(answers!A2:' + String.fromCharCode(64 + HEAD.length) + ', TO_TEXT(answers!B2:B)="' + q + '"), "No answers")');
+  t.getRange("A2:A").setNumberFormat("mmm d, h:mm am/pm");
 }
 
 function view(q, id, admin) {

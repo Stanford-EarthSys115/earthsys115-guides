@@ -4,6 +4,8 @@ The exercise pages (`boe.html`) are static pages on the guides site. A static pa
 
 One script and one sheet serve every exercise. The questions are defined in `boe/exercises.json`; adding or changing an exercise needs no change in Google. An exercise can have up to six number or multiple-choice parts (columns `a` to `f`) and any number of written parts (stored together in the `text` column, never shown to the class).
 
+Each exercise also gets its own tab (named `1.1`, `1.2`, ...), made when its first answer arrives. Those tabs are live views of the `answers` tab, which is the one place answers are stored: edit or delete rows in `answers`.
+
 ## Set up (once, about five minutes)
 
 1. Signed in to Google with your Stanford account, make a new Google Sheet. Name it something like "EarthSys 115 W27 back-of-envelope".

@@ -5,7 +5,7 @@
 const http = require("http"), fs = require("fs"), path = require("path"), vm = require("vm");
 const root = path.join(__dirname, "..");
 const rows = [["time", "exercise", "sunet", "a", "b", "c"]];   // an older sheet: the script widens the header itself
-const props = {BOE_KEY: "dev"}, cache = {};
+const props = {BOE_KEY: "dev"}, cache = {}, tabs = {};
 const sheet = {
   getDataRange: () => ({getValues: () => rows.map(r => r.map(v => (typeof v === "string" && v[0] === "'" ? v.slice(1) : v)))}),
   getRange: (r, c, n, w) => ({setValues: v => { rows[r - 1] = v[0]; }, getValue: () => rows[r - 1][c - 1], setValue: v => { rows[r - 1][c - 1] = v; }}),
@@ -13,7 +13,10 @@ const sheet = {
   appendRow: r => rows.push(r), getLastRow: () => rows.length, setFrozenRows() {},
 };
 const ctx = vm.createContext({
-  SpreadsheetApp: {getActive: () => ({getSheetByName: () => sheet})},
+  SpreadsheetApp: {getActive: () => ({
+    getSheetByName: n => (n === "answers" ? sheet : tabs[n] || null), getNumSheets: () => 2 + Object.keys(tabs).length,
+    insertSheet: n => (tabs[n] = {setFrozenRows() {}, getRange: () => ({setValues() {}, setNumberFormat() {}, setFormula: f => { tabs[n].formula = f; }})}),
+  })},
   PropertiesService: {getScriptProperties: () => ({getProperty: k => props[k] || null, setProperty: (k, v) => { props[k] = v; }})},
   CacheService: {getScriptCache: () => ({get: k => (cache[k] && cache[k].t > Date.now() ? cache[k].v : null), put: (k, v, s) => { cache[k] = {v, t: Date.now() + s * 1000}; }, remove: k => { delete cache[k]; }})},
   LockService: {getScriptLock: () => ({waitLock() {}, releaseLock() {}})},
@@ -25,6 +28,7 @@ const types = {".html": "text/html", ".js": "text/javascript", ".css": "text/css
 http.createServer((req, res) => {
   const u = new URL(req.url, "http://x");
   if (u.pathname === "/_rows") return res.end(JSON.stringify(rows));
+  if (u.pathname === "/_tabs") return res.end(JSON.stringify(tabs));
   if (u.pathname === "/api/boe") {
     res.setHeader("Content-Type", "application/json");
     if (req.method === "GET") return res.end(ctx.doGet({parameter: Object.fromEntries(u.searchParams)}));
