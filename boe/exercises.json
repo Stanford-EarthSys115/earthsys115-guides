@@ -38,7 +38,9 @@
      "label": "c. What would need to be true to make putting a data center in space a good idea?",
      "hint": "A sentence or two. Your instructor sees this; the class does not."
     }
-   ]
+   ],
+   "week": "Week 1",
+   "summary": "What would the radiators for a 100 megawatt data center in orbit weigh, and what would it cost to launch them?"
   },
   {
    "id": "1.2",
@@ -78,7 +80,9 @@
       "The ratio would go down"
      ]
     }
-   ]
+   ],
+   "week": "Week 1",
+   "summary": "How does the water you use to shower compare with the water footprint of your use of large language models?"
   },
   {
    "id": "2.1",
@@ -111,7 +115,9 @@
       "No"
      ]
     }
-   ]
+   ],
+   "week": "Week 2",
+   "summary": "What is a hectare of forest worth each year to the coffee farm next to it?"
   },
   {
    "id": "2.2",
@@ -136,7 +142,9 @@
      "unit": "years",
      "min": 0
     }
-   ]
+   ],
+   "week": "Week 2",
+   "summary": "When does a more efficient air conditioner that costs $2,000 more pay for itself?"
   },
   {
    "id": "3.1",
@@ -163,7 +171,9 @@
      "hint": "Negative if a decrease, positive if an increase",
      "min": -100
     }
-   ]
+   ],
+   "week": "Week 3",
+   "summary": "How much of a highway gas station’s business is fuel, and what happens to it when half of vehicles are electric?"
   },
   {
    "id": "3.2",
@@ -201,7 +211,9 @@
       "Power"
      ]
     }
-   ]
+   ],
+   "week": "Week 3",
+   "summary": "How big a building, and how much power, would it take to grow wheat indoors for a city of a million people?"
   },
   {
    "id": "4.1",
@@ -233,7 +245,9 @@
       "No"
      ]
     }
-   ]
+   ],
+   "week": "Week 4",
+   "summary": "Is a $300 million seawall worth it for 1,000 homes facing a 1% annual chance of a damaging flood?"
   },
   {
    "id": "4.2",
@@ -251,7 +265,9 @@
      "label": "What is the cost per ton of CO₂ emissions avoided by reducing the quantity of cement per ton of concrete by 10%?",
      "unit": "dollars per ton of CO₂ avoided"
     }
-   ]
+   ],
+   "week": "Week 4",
+   "summary": "What does it cost per ton of CO₂ avoided to use 10% less cement in concrete?"
   },
   {
    "id": "5.1",
@@ -280,7 +296,9 @@
       "2 (human health)"
      ]
     }
-   ]
+   ],
+   "week": "Week 5",
+   "summary": "Protect 100 evacuated homes, or put out a fire whose smoke will reach a city of a million people?"
   }
  ]
 }

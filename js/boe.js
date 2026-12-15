@@ -84,20 +84,27 @@
     ]);
   }
 
+  // The landing page, laid out like the guides index: a group per week, one entry per exercise.
   function list() {
     document.title = "EarthSys 115 back-of-envelope exercises";
     main.innerHTML = "";
-    main.appendChild(head('<a href="index.html">EarthSys 115 guides</a> · Winter 2027', "Back-of-envelope exercises",
-      "One estimate at the end of every lecture in Weeks 1 to 5. Work it out with your group, then enter your answer on the page for that day."));
-    var ul = el("ul", {class: "b-list"});
+    main.appendChild(head('<a href="index.html">EarthSys 115 guides</a> · Science for Sustainable Solutions · Winter 2027', "Back-of-envelope exercises",
+      "One rough estimate at the end of every lecture in Weeks 1 to 5. Work it out with your group, then enter your answer on the page for that day."));
+    var prose = el("div", {class: "prose"}), ul = null, week = null;
     DEF.exercises.forEach(function (e) {
-      ul.appendChild(el("li", {}, [el("span", {class: "num", text: e.id}), el("div", {}, [
+      if (e.week !== week) {
+        week = e.week;
+        prose.appendChild(el("h2", {class: "g-group", text: week || "Exercises"}));
+        ul = el("ul", {class: "g-list"}); prose.appendChild(ul);
+      }
+      ul.appendChild(el("li", {}, [
+        el("p", {class: "when"}, [el("span", {text: "Goes with"}), "Lecture " + e.lecture + " (" + e.date + ")" + (e.status === "draft" ? " · draft, will change" : "")]),
         el("a", {href: "boe.html?q=" + e.id, text: e.title}),
-        el("p", {text: e.date + " · Lecture " + e.lecture + (e.status === "draft" ? " · draft" : "")})
-      ])]));
+        e.summary ? el("p", {text: e.summary}) : null
+      ]));
     });
-    main.appendChild(el("div", {class: "b-wrap"}, [ul,
-      el("p", {class: "g-foot", html: 'New to these? Read <a href="guide.html?g=back-of-envelope">Make a back-of-envelope estimate</a>.'})]));
+    main.appendChild(prose);
+    main.appendChild(el("p", {class: "g-foot", html: 'New to these? Read <a href="guide.html?g=back-of-envelope">Make a back-of-envelope estimate</a>. Answers are not graded for correctness; they count toward participation.'}));
   }
 
   function page() {
