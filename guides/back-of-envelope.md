@@ -9,9 +9,9 @@ type: activity
 
 A back-of-envelope estimate is a quick calculation, made with what you already know and a few reasonable guesses, that gets you close enough to be useful. Breaking a problem down to what you know and what you need to guess at shows you where the uncertainty in the answer comes from.
 
-In class you work in a small group (4 to 6 people) and submit your answer on the class form. Answers are not graded for correctness. They count toward your participation.
+In class you work in a small group (4 to 6 people). Each of you then enters the answer, with your SUNet ID, on [the page for that day's exercise](boe.html); the slide has a QR code that takes you there. Answers are not graded for correctness. They count toward your participation.
 
-The example below is the question from the first lecture: how many doughnuts would you need to supply the energy to keep a 60 watt light bulb burning for 24 hours?
+The example below is a classic: how many doughnuts would you need to supply the energy to keep a 60 watt light bulb burning for 24 hours?
 
 ## In class
 
@@ -62,7 +62,7 @@ Change your least certain guess and see how far the answer moves. Then look for 
 This is often where the interesting part of the problem is.
 
 ::step
-do: Submit your group's answer.
-- *area: On the class form: your answer, in the units asked for. // One line on your biggest guess helps the discussion next time.
+do: Submit your answer.
+- *area: On the exercise page: your SUNet ID and your answer, in the units asked for. // One line on your biggest guess helps the discussion next time.
 
-Submit on the class form before you leave. The next lecture opens with the class's answers and a worked solution.
+Submit on the exercise page before you leave. Once you have submitted, the page shows what the rest of the class said. The next lecture opens with the class's answers and a worked solution.
