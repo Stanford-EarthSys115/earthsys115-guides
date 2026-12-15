@@ -118,6 +118,7 @@
       wrap.appendChild(g);
     }
     wrap.appendChild(form());
+    if (EX.after) wrap.appendChild(el("p", {class: "b-given", text: EX.after}));
     wrap.appendChild(el("section", {class: "b-results", id: "results"}));
     wrap.appendChild(el("div", {id: "admin"}));
     var foot = el("p", {class: "g-foot"}, [

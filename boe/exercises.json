@@ -6,23 +6,34 @@
    "id": "1.1",
    "lecture": "1.1 Setting the table",
    "date": "Tues Jan 5",
-   "title": "Doughnuts for a light bulb",
+   "title": "A data center in space",
    "prompt": [
-    "How many doughnuts would you need to supply the energy to keep a 60 watt light bulb burning for 24 hours?"
+    "A 100 megawatt data center in orbit needs about 250,000 m² of radiator to get rid of its heat."
    ],
    "given": [
-    "1 kilowatt-hour = roughly 860 Calories"
+    "Space station radiators weigh 14 kg per m²",
+    "Launch costs about $3,400 per kg",
+    "A 100 megawatt data center on the ground costs $1 to 4 billion"
    ],
    "fields": [
     {
      "id": "a",
      "kind": "number",
-     "label": "Number of doughnuts",
-     "unit": "doughnuts",
-     "hint": "Rounded to the nearest doughnut",
+     "label": "a. What do the radiators weigh?",
+     "unit": "tons",
+     "hint": "1 ton = 1,000 kg",
+     "min": 0
+    },
+    {
+     "id": "b",
+     "kind": "number",
+     "label": "b. What does it cost to launch them?",
+     "unit": "dollars",
+     "hint": "You can type 2.5 billion or 2.5e9",
      "min": 0
     }
-   ]
+   ],
+   "after": "c. What would need to be true to make putting a data center in space a good idea? We will talk about this one together."
   },
   {
    "id": "1.2",
