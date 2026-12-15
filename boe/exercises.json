@@ -88,36 +88,41 @@
    "id": "2.1",
    "lecture": "2.1 Protecting the oceans",
    "date": "Tues Jan 12",
-   "status": "draft",
-   "note": "This is last year's exercise on forests. It will be replaced when the lecture on the oceans is written.",
-   "title": "A hectare of forest beside a coffee farm",
+   "title": "Farmed salmon and the land that feeds them",
    "prompt": [
-    "Being adjacent to forest increases the yield of coffee crops by about 10% by providing natural habitat for pollinators.",
-    "If the forest needs to be at least 100 m wide and the crops within 100 m of the forest to benefit, what is the annual value to the farmer of preserving a hectare of forest next to their coffee farm?"
+    "Farmed salmon are now fed mostly crops. Growing 1 kg of salmon takes about 1.35 kg of feed, and about three quarters of that feed is crops such as soy and wheat.",
+    "Cropland yields about 3 tons of these crops per hectare each year."
    ],
    "given": [
-    "1 hectare is 100 m by 100 m"
+    "1 hectare = 10,000 m²",
+    "1 km² = 1,000,000 m²",
+    "1 ton = 1,000 kg"
    ],
    "fields": [
     {
      "id": "a",
      "kind": "number",
-     "label": "a. Annual value of preserving the hectare of forest",
-     "unit": "dollars per hectare per year",
+     "label": "a. How much cropland does it take to grow the feed for 1 kg of salmon?",
+     "unit": "m²",
      "min": 0
     },
     {
      "id": "b",
-     "kind": "choice",
-     "label": "b. If the value of the timber is 100 times more than the annual value of the yield boost, should the forest be cleared?",
-     "options": [
-      "Yes",
-      "No"
-     ]
+     "kind": "number",
+     "label": "b. Beef takes about 326 m² of land per kg. Norway farms 1.5 million tons of salmon a year. How much land would the same weight of beef take?",
+     "unit": "km²",
+     "hint": "You can type 2.5 million or 2.5e6",
+     "min": 0
+    },
+    {
+     "id": "c",
+     "kind": "text",
+     "label": "c. What does your salmon estimate leave out?",
+     "hint": "A sentence or two. Your instructor sees this; the class does not."
     }
    ],
    "week": "Week 2",
-   "summary": "What is a hectare of forest worth each year to the coffee farm next to it?"
+   "summary": "How much cropland does it take to feed a farmed salmon, and how does that compare with beef?"
   },
   {
    "id": "2.2",
