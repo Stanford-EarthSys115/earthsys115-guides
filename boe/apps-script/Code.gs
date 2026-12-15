@@ -8,13 +8,17 @@
  * Set up once: run setup() from the editor, then Deploy > New deployment >
  * Web app, "Execute as: Me", "Who has access: Anyone". See README.md.
  */
-var HEAD = ["time", "exercise", "sunet", "a", "b", "c", "text"];
-var FIELDS = ["a", "b", "c"];
+// One script serves every exercise. The questions live in boe/exercises.json on the guides site, not here:
+// an exercise may have up to six number or multiple-choice parts (a to f) and any number of written
+// parts, which are stored together in the "text" column. Adding or changing exercises needs no change here.
+var FIELDS = ["a", "b", "c", "d", "e", "f"];
+var HEAD = ["time", "exercise", "sunet"].concat(FIELDS, ["text"]);
+var ID = /^[A-Za-z0-9][A-Za-z0-9._-]{0,19}$/;   // an exercise id, such as 1.1, 10.2 or midterm-review
 
 function setup() {
   var ss = SpreadsheetApp.getActive();
   var sh = ss.getSheetByName("answers") || ss.insertSheet("answers");
-  if (sh.getLastRow() === 0) { sh.appendRow(HEAD); sh.setFrozenRows(1); }
+  sh.getRange(1, 1, 1, HEAD.length).setValues([HEAD]); sh.setFrozenRows(1);
   var p = ss.getSheetByName("participation") || ss.insertSheet("participation");
   p.getRange("A1").setFormula('=IFERROR(QUERY(answers!A:F,"select C, count(A) where C is not null group by C pivot B",1),"No answers yet")');
   var props = PropertiesService.getScriptProperties();
@@ -25,7 +29,7 @@ function setup() {
 function doGet(e) {
   try {
     var q = String(e.parameter.q || "");
-    if (!/^\d\.\d$/.test(q)) return out({error: "No such exercise."});
+    if (!ID.test(q)) return out({error: "No such exercise."});
     return out(view(q, cleanId(e.parameter.id), isAdmin(e.parameter.k)));
   } catch (err) { return out({error: "Something went wrong. Try again."}); }
 }
@@ -34,7 +38,7 @@ function doPost(e) {
   try {
     var b = JSON.parse(e.postData.contents || "{}");
     var q = String(b.q || "");
-    if (!/^\d\.\d$/.test(q)) return out({error: "No such exercise."});
+    if (!ID.test(q)) return out({error: "No such exercise."});
     var props = PropertiesService.getScriptProperties();
     if (b.action) {
       if (!isAdmin(b.key)) return out({error: "That key is not right."});
@@ -58,7 +62,7 @@ function doPost(e) {
       else row.push("");
     });
     // a written answer (for open questions): kept in the sheet, never sent back to a page
-    var text = typeof b.text === "string" ? b.text.replace(/[\u0000-\u0008\u000b-\u001f]/g, "").trim().slice(0, 1000) : "";
+    var text = typeof b.text === "string" ? b.text.replace(/[\u0000-\u0008\u000b-\u001f]/g, "").trim().slice(0, 3000) : "";
     row.push(text ? "'" + text : "");
     if (text) any = true;
     if (!any) return out({error: "Enter at least one answer."});
@@ -66,7 +70,7 @@ function doPost(e) {
     lock.waitLock(20000);
     try {
       var sh = SpreadsheetApp.getActive().getSheetByName("answers");
-      if (sh.getRange(1, 7).getValue() === "") sh.getRange(1, 7).setValue("text");
+      if (sh.getRange(1, HEAD.length).getValue() !== "text") sh.getRange(1, 1, 1, HEAD.length).setValues([HEAD]);
       var data = sh.getDataRange().getValues(), at = -1;
       for (var i = 1; i < data.length; i++) if (String(data[i][1]) === q && String(data[i][2]) === id) { at = i + 1; break; }
       if (at > 0) sh.getRange(at, 1, 1, row.length).setValues([row]);

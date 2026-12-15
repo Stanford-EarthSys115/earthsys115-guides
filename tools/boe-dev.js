@@ -4,11 +4,12 @@
 //   node tools/boe-dev.js          then open http://localhost:8115/boe.html
 const http = require("http"), fs = require("fs"), path = require("path"), vm = require("vm");
 const root = path.join(__dirname, "..");
-const rows = [["time", "exercise", "sunet", "a", "b", "c", ""]];
+const rows = [["time", "exercise", "sunet", "a", "b", "c"]];   // an older sheet: the script widens the header itself
 const props = {BOE_KEY: "dev"}, cache = {};
 const sheet = {
   getDataRange: () => ({getValues: () => rows.map(r => r.map(v => (typeof v === "string" && v[0] === "'" ? v.slice(1) : v)))}),
   getRange: (r, c, n, w) => ({setValues: v => { rows[r - 1] = v[0]; }, getValue: () => rows[r - 1][c - 1], setValue: v => { rows[r - 1][c - 1] = v; }}),
+  _rows: rows,
   appendRow: r => rows.push(r), getLastRow: () => rows.length, setFrozenRows() {},
 };
 const ctx = vm.createContext({
@@ -23,6 +24,7 @@ vm.runInContext(fs.readFileSync(path.join(root, "boe/apps-script/Code.gs"), "utf
 const types = {".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".svg": "image/svg+xml", ".md": "text/plain", ".png": "image/png", ".jpg": "image/jpeg"};
 http.createServer((req, res) => {
   const u = new URL(req.url, "http://x");
+  if (u.pathname === "/_rows") return res.end(JSON.stringify(rows));
   if (u.pathname === "/api/boe") {
     res.setHeader("Content-Type", "application/json");
     if (req.method === "GET") return res.end(ctx.doGet({parameter: Object.fromEntries(u.searchParams)}));

@@ -2,6 +2,8 @@
 
 The exercise pages (`boe.html`) are static pages on the guides site. A static page cannot save anything, so each answer is sent to a small Google Apps Script attached to a Google Sheet in the instructor's Stanford Google account. The sheet is the record: one row per student per exercise (time, exercise, SUNet ID, answers), plus a `participation` tab that counts answers per student per exercise. SUNet IDs stay in the sheet and are never sent back to a page.
 
+One script and one sheet serve every exercise. The questions are defined in `boe/exercises.json`; adding or changing an exercise needs no change in Google. An exercise can have up to six number or multiple-choice parts (columns `a` to `f`) and any number of written parts (stored together in the `text` column, never shown to the class).
+
 ## Set up (once, about five minutes)
 
 1. Signed in to Google with your Stanford account, make a new Google Sheet. Name it something like "EarthSys 115 W27 back-of-envelope".

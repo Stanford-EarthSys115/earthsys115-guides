@@ -188,8 +188,8 @@
           if (isNaN(n)) bad = "We cannot read “" + raw + "” as a number.";
           answers[fd.id] = n; shown[fd.id] = raw;
         } else if (fd.kind === "text") {
-          written = document.getElementById("f-" + fd.id).value.trim();
-          if (written) shown[fd.id] = written;
+          var w1 = document.getElementById("f-" + fd.id).value.trim();
+          if (w1) { shown[fd.id] = w1; written += (written ? "\n" : "") + fd.id + ". " + w1; }
         } else {
           var c = f.querySelector('input[name="f-' + fd.id + '"]:checked');
           if (c) { answers[fd.id] = c.value; shown[fd.id] = c.value; }
