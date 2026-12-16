@@ -128,3 +128,9 @@ code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-si
 .desktop .ui-primary { background: #0969da; border-color: #0860ca; }
 .desktop .chrome .ttl { margin: 0 auto; }
 .b-sep { width: 0; height: 30px; border-left: 1.5px solid var(--muted); margin: 0 2px; }
+
+/* The lab symbol has dark lines; on a dark page show the light version. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .marks img[src$="lab-mark.svg"] { content: url(../images/lab-mark-light.png); }
+}
+:root[data-theme="dark"] .marks img[src$="lab-mark.svg"] { content: url(../images/lab-mark-light.png); }
