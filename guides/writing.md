@@ -94,3 +94,12 @@ url: github.com/Stanford-EarthSys115/earthsys115-w27-p07/blob/main/story.md
 When the story is drafted, write about 150 words that are a small version of the whole: a sentence or two for each of the six questions. Then cut that down to the headline and the one or two sentences under it.
 
 Written last, they describe the story you wrote, not the one you planned. They are also the only part many readers will see, so they deserve the most care.
+
+## Stories to study
+
+Read a few professional scrolling stories before you build yours. Each of these is from *The New York Times*. Notice how little text each step has, and how the graphic changes to make one point at a time.
+
+- [Russia's front line in Ukraine, in maps](https://www.nytimes.com/interactive/2026/12/19/world/europe/putin-russia-ukraine-war-frontline-maps.html) (December 2026). Look at the diagrams: simple shapes, thin lines, direct labels, a few colors and one typeface, the same kind we use in lecture. Then look at the end, where the story lists more to read. Yours can end the same way, pointing to the key readings behind your project.
+- [How ventilation makes a classroom safer](https://www.nytimes.com/interactive/2021/02/26/science/reopen-schools-safety-ventilation.html) (February 2021).
+- [Flash floods and a landslide in Nepal](https://www.nytimes.com/interactive/2026/09/01/world/asia/nepal-flash-floods-landslide.html) (September 2026).
+- [A timeline of the Palisades and Eaton fires in Los Angeles](https://www.nytimes.com/interactive/2025/01/18/us/los-angeles-fires-palisades-eaton-timeline.html) (January 2025).
