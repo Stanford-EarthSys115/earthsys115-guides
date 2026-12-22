@@ -23,6 +23,29 @@ The three styles:
 ## If you write the code yourself
 
 ::step
+do: Pick an editor, and open the whole project folder in it.
+app: terminal
+title: VS Code: terminal, in the project folder
+- $: python3 4-analysis/code/area_by_county.py
+- *>: Wrote 4-analysis/data/area_by_county.csv (58 rows)
+
+Any editor works. If you have no favorite, use Python in [VS Code](https://code.visualstudio.com), which is free and the same on Mac and Windows. Install its Python extension, then choose **File > Open Folder** and pick your project folder, so every path in your code starts from the top of the repository.
+
+- **Already know R or MATLAB?** Stay with it. RStudio (free) is the usual editor for R.
+- **Run code from the project folder.** VS Code has a terminal built in (**Terminal > New Terminal**), which is also where Claude Code or Codex would start if you want a review later.
+- **Avoid Google Colab for project work.** The notebook and data sit in your Google Drive, not in the repository, so your group and the next one cannot run them. If you do use it, download the notebook and the results into `4-analysis/` and commit them.
+
+::step
+do: Write down the packages your code needs.
+app: terminal
+title: 4-analysis/code/requirements.txt
+- >: pandas
+- >: matplotlib
+- *>: geopandas
+
+In Python, install a package with `python3 -m pip install pandas`, and add its name to `4-analysis/code/requirements.txt`, one per line. The next group then installs everything at once with `python3 -m pip install -r 4-analysis/code/requirements.txt`. In R or MATLAB, list the packages or toolboxes in a comment at the top of each script.
+
+::step
 do: Ask for explanations, not finished code.
 url: claude.ai
 - h: New chat
@@ -45,7 +68,17 @@ title: MATLAB: area_by_county.m
 
 MATLAB works fine for the analysis (Stanford has a license). Keep the `.m` files in `4-analysis/code/`, and save the results the story needs in `4-analysis/data/`, so the next group can use them without MATLAB. Figures made in MATLAB can go in the story too: see *Making figures* below.
 
-The same goes for R and for Python notebooks: the code in `code/`, the results in `data/`.
+The same goes for R: the code in `code/`, the results in `data/`.
+
+::step
+do: Explored in a notebook? Finish in a script.
+app: terminal
+title: Terminal, in the project folder
+- >: 4-analysis/code/explore.ipynb          where you tried things
+- *>: 4-analysis/code/area_by_county.py      what makes the result
+- $: python3 4-analysis/code/area_by_county.py
+
+Notebooks (Jupyter, in VS Code or on their own) are good for exploring. They are hard to review on GitHub, and cells run out of order can give a result nobody can reproduce. Once a calculation or figure is final, move it into a plain script that runs from top to bottom, and check that the script gives the same numbers. Commit the notebook too if it helps the next group see what you tried.
 
 ::step
 do: Before you commit, ask for a review.
