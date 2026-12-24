@@ -9,6 +9,8 @@ The page reuses the class story design system (`css/design.css`, copied from the
 Each guide starts with settings between `---` lines (`title`, `dek`, `time`, `when` (what lecture, section or phase the guide goes with), `type`, `status: draft` to show the draft banner, and `logos: github` to show the GitHub mark beside the lab symbol). The lab symbol (`images/lab-mark.svg`, from the lab website) appears on every guide; the GitHub mark (`images/github-mark.svg`) comes from GitHub's own icon set, Primer Octicons. Then:
 
 - `## Heading` starts a new section. Text before the first step of a section is ordinary prose.
+- `## Heading {Phase 4}` adds a "For Phase 4" line under the heading and beside it in the guide's contents list. Use it to say which phase or assignment a section is for. A guide with three or more headings gets a contents list at the top, and each heading can be linked to (`guide.html?g=writing#first-outline`).
+- The "By phase" list at the top of `index.html` is written by hand. When a guide or section is added, renamed or retagged, update it there too.
 - `::step` starts a step. The lines right after it, up to the first blank line, describe the step and its sketched screen. After the blank line comes the step's text.
 
 Settings for a step:

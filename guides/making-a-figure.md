@@ -17,7 +17,7 @@ Understandable comes first. The steps below are in the order to work through the
 
 For the mechanics (where figure scripts live in your repository, and how to make them with an AI assistant) see the technical guide [Work on your project with an AI assistant](guide.html?g=working-with-ai).
 
-## First: what is the point?
+## First: what is the point? {Phase 3 sketches, then Phase 4}
 
 ::step
 do: Write the message of the figure in one sentence.
@@ -39,7 +39,7 @@ Draw the axes, label them with units, and sketch the shapes you expect the data 
 
 The sketch is also a check. If the real figure looks very different from what you expected, find out why before you trust it.
 
-## Second: which kind of figure carries it?
+## Second: which kind of figure carries it? {Phases 3 and 4}
 
 ::step
 do: Try several versions, then choose.
@@ -59,7 +59,7 @@ Stretch your empathy. Imagine an intelligent person who is not an expert in your
 
 A second test: if someone took a screenshot of the figure and put it in a slide with no caption, would it still make sense?
 
-## Third: take away what does not help
+## Third: take away what does not help {Phases 4 and 5}
 
 ::step
 do: Remove everything that does not carry information.
@@ -81,7 +81,7 @@ A title that states the finding does more than one that names the variables. A s
 
 Keep the source of the data small and at the bottom.
 
-## Last: make it so it can be made again
+## Last: make it so it can be made again {Phase 4}
 
 ::step
 do: Keep the script, and note anything done by hand.

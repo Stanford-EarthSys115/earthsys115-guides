@@ -89,7 +89,25 @@ code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-si
 }
 @media (prefers-reduced-motion: reduce) { .hi { animation: none; } .g-step { transition: none; } }
 
+/* Contents list and per-section "For" line */
+.g-sec { scroll-margin-top: var(--s-4); }
+.g-for { max-width: var(--measure); margin: calc(-1 * var(--s-2)) auto var(--s-4); }
+.g-toc { max-width: var(--measure); margin: var(--s-8) auto 0; border-top: 1px solid var(--rule); }
+.g-toc-h { font-family: var(--font-display); font-size: var(--t-xs); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: var(--s-3) 0 var(--s-1); }
+.g-toc ul { list-style: none; padding: 0; margin: 0; }
+.g-toc li { display: flex; justify-content: space-between; align-items: baseline; gap: var(--s-4); padding: var(--s-1) 0; }
+.g-toc a { font-family: var(--font-display); font-weight: 600; font-size: var(--t-sm); color: var(--ink); text-decoration: none; }
+.g-toc a:hover { color: var(--accent); }
+.g-toc-for { font-family: var(--font-display); font-size: var(--t-xs); text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); text-align: right; flex: none; }
+
 /* Index */
+.g-phase { list-style: none; padding: 0; margin: var(--s-4) 0 0; }
+.g-phase > li { padding: var(--s-4) 0; border-top: 1px solid var(--rule); }
+.g-phase h3 { font-family: var(--font-display); font-weight: 800; font-size: var(--t-lg); margin: 0; }
+.g-phase .when { font-family: var(--font-display); font-size: var(--t-xs); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 0 0 var(--s-1); }
+.g-phase .when span { color: var(--accent); margin-right: 0.5em; }
+.g-phase ul { margin: var(--s-2) 0 0; padding-left: 1.1em; color: var(--ink-2); }
+.g-phase ul li { margin: var(--s-1) 0; }
 .g-list { list-style: none; padding: 0; margin: var(--s-8) 0; }
 .g-list li { padding: var(--s-4) 0; border-top: 1px solid var(--rule); }
 .g-group { font-family: var(--font-display); font-weight: 800; font-size: var(--t-xl); line-height: 1.15; margin: var(--s-12) 0 var(--s-1); }

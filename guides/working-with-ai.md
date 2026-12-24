@@ -20,7 +20,7 @@ The three styles:
 - **The assistant writes the code, from your terminal** (Claude Code or Codex). You describe each step, read what it proposes, run it and check it. This is how most of the class will work.
 - **Everything in the browser** (the Claude or ChatGPT chat app). Nothing to install, but more copying by hand, and nothing is recorded for you.
 
-## If you write the code yourself
+## If you write the code yourself {Phase 4}
 
 ::step
 do: Pick an editor, and open the whole project folder in it.
@@ -90,7 +90,7 @@ title: Terminal: claude
 
 Starting Claude Code or Codex in the project folder just to review your code is a good habit, and this session is recorded. Ask it not to change anything, then fix what you agree with yourself.
 
-## If the assistant writes the code, from your terminal
+## If the assistant writes the code, from your terminal {Phase 4}
 
 ::step
 do: Start from the plan, and ask for steps before code.
@@ -135,7 +135,7 @@ The project's instructions tell the assistant to offer this after a substantive 
 
 Then commit the code, the data, the log entry and the session record together, and push.
 
-## If you work in the browser
+## If you work in the browser {Phases 2 to 5}
 
 ::step
 do: Upload your data to the chat, and ask to see the code.
@@ -159,7 +159,7 @@ Download the result, save the code as a `.py` file, and upload both in GitHub (*
 
 The chat is not recorded automatically, so the log entry matters more here. Paste in the prompts that produced the result, or a link to the chat if the app lets you share one with classmates, and say how you checked it.
 
-## Making figures
+## Making figures {Phases 4 and 5}
 
 Good figures rarely come out right the first time. Here are three ways to get there, and they work well together: sketch first, try several versions, and finish by hand where it helps.
 
@@ -235,7 +235,7 @@ title: Terminal: earthsys115-w27-p07
 
 Start a preview with the line shown, and open the page. Check that the figure shows what the sentence beside it says. Then look at it on your phone: text that is readable on a laptop is often too small there, so make labels larger than feels necessary.
 
-## Writing the story
+## Writing the story {Phase 5}
 
 Writing goes better in two passes: first work out what you want to say, then say it. The first pass is yours; an assistant helps most in the second.
 
@@ -296,7 +296,7 @@ When the story is drafted, write a summary of about 150 words at the end of `OUT
 
 Writing these last means they describe the story you wrote, not the one you planned.
 
-## Writing log entries
+## Writing log entries {Every phase}
 
 ::step
 do: A useful log entry.
@@ -319,7 +319,7 @@ url: github.com/Stanford-EarthSys115/earthsys115-w27-p07/blob/main/AI_LOG.md
 
 You do not need an entry for a typo, a color or a renamed file.
 
-## How your group sees the work, and picks it up
+## How your group sees the work, and picks it up {Every phase}
 
 ::step
 do: See what a groupmate did.

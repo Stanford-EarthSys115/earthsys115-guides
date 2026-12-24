@@ -17,7 +17,7 @@ Ask three things of every candidate question:
 
 Why last? Because if you ask it first, you will only ask questions you already know how to answer, and those are rarely the ones that matter most. You often won't know whether data exists or whether a method is up to the job until you look, and finding out is part of research. Plenty of questions that sound impossible turn out to have the data sitting in a public archive. So write the question down first, then find out whether it can be answered.
 
-## First: would the answer matter?
+## First: would the answer matter? {Homework 1-4, the midterm, Phase 1}
 
 ::step
 do: Name who would want the answer.
@@ -57,7 +57,7 @@ do: Ask whether someone else is bound to do it anyway.
 
 If the question is the obvious next step that many groups are already racing to answer, your answer adds little: it would have arrived anyway. A question few people are asking, or one that brings together two things usually studied apart, is worth more. The literature review in Phase 2 checks this properly; for now, a quick search and your own judgment are enough.
 
-## Second: does it interest you?
+## Second: does it interest you? {Homework 1-4, the midterm, Phase 1}
 
 ::step
 do: Ask whether you would want to work on it.
@@ -65,7 +65,7 @@ do: Ask whether you would want to work on it.
 
 You will spend a quarter with this question, and another group will inherit it from you, so it has to be one someone wants to pursue. Your own interest counts. But if a question interests you and fails every test above, ask why it interests you; there is often a related question that would matter more.
 
-## Last: can it be answered?
+## Last: can it be answered? {Phase 1}
 
 ::step
 do: Only now, ask what it would take to answer it.
@@ -79,7 +79,7 @@ do: If it is too big, shrink it rather than replace it.
 
 When a question that matters turns out too large for a quarter, keep what makes it matter and cut the rest: one state instead of a country, one sector instead of an economy, a published estimate instead of building your own model. A smaller version of an important question beats a complete answer to a trivial one.
 
-## Bringing it to the workshop and to Phase 1
+## Bringing it to the workshop and to Phase 1 {Week 4 section, Phase 1}
 
 ::step
 do: Bring two or three questions, and work through them in this order.

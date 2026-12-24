@@ -11,7 +11,7 @@ Each project has its own repository in the class organization, made from the cla
 
 At any time your group can edit exactly one project repository: the one you currently hold. You can read all the others.
 
-## Find your way around
+## Find your way around {Every phase}
 
 ::step
 do: Open your project's repository.
@@ -46,7 +46,7 @@ url: github.com/Stanford-EarthSys115/earthsys115-w27-p03/tree/main/2-literature
 
 Every phase folder has a `README.md` saying what belongs in it. The group before you also left notes in its own phase folder. Read both before you change anything.
 
-## Change and add files
+## Change and add files {Every phase}
 
 ::step
 do: Edit a text file.
@@ -92,7 +92,7 @@ On any repository page, press the **.** (period) key. A full editor opens in the
 
 If you use an AI assistant to write code, see the [AI tools guide](guide.html?g=ai-tools) for working on a copy on your own computer.
 
-## Work together without overwriting each other
+## Work together without overwriting each other {Every phase}
 
 ::step
 do: Split the work by file.
@@ -118,7 +118,7 @@ url: github.com/Stanford-EarthSys115/earthsys115-w27-p03/commit/3f9c2a1
 
 Click **Commits** on the repository page, then any commit, to see exactly what changed. This history is the record of who did what. The teaching team uses it alongside peer evaluations.
 
-## Keep the AI log as you go
+## Keep the AI log as you go {Every phase}
 
 ::step
 do: Add an entry to AI_LOG.md.
@@ -131,7 +131,7 @@ Sessions with Claude Code or Codex are recorded for you in `ai-log/sessions/` ([
 
 Examples of good and weak entries are in [the guide to working with an AI assistant](guide.html?g=working-with-ai). The session records and the log are both graded in every phase. Never edit or delete a session record: a check runs on every push and flags it.
 
-## Hand it on
+## Hand it on {The end of Phases 1 to 4}
 
 ::step
 do: Before the deadline, commit everything.
@@ -174,7 +174,7 @@ url: github.com/Stanford-EarthSys115/earthsys115-w27-p07/new/main/receipt-memos
 
 Within 72 hours of receiving a project, your group writes a one-page receipt memo in the `receipt-memos` folder. Copy the headings from `TEMPLATE.md`: what you received, what is strong, what is missing or wrong, three handoff ratings, what you will do, and questions for the sending group.
 
-## Phase 5: the story
+## Phase 5: the story {Phase 5}
 
 ::step
 do: Your story is already a web page.

@@ -11,7 +11,7 @@ In this class you present four ways: a lightning talk on your question (Phase 1)
 
 A lightning talk is one slide per group, one speaker, three minutes, timed. The slide goes in the shared class deck by 8:00am that morning.
 
-## The slide
+## The slide {Lightning talks, Phases 1 and 4}
 
 ::step
 do: Write your point as a full sentence. That is your title.
@@ -39,7 +39,7 @@ do: Take almost everything else off.
 
 The audience cannot read a paragraph and listen to you at the same time. What you would have written on the slide is what you say.
 
-## The three minutes
+## The three minutes {Lightning talks, Phases 1 and 4}
 
 ::step
 do: Plan four beats.
@@ -65,7 +65,7 @@ do: Remember who is listening.
 
 After each rotation, another group takes over your project. Your talk is their first look at it, so tell them what they most need to know. Every student also writes an exit ticket on one other group's talk: one strength and one question.
 
-## Gallery walks and the showcase
+## Gallery walks and the showcase {Phases 2, 3 and 5}
 
 ::step
 do: At a gallery walk, be ready to explain any part of the work.

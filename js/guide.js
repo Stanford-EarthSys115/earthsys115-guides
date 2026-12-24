@@ -182,9 +182,25 @@
       (m.time ? '<p class="meta">About ' + esc(m.time) + "</p>" : "") +
       (m.status === "draft" ? '<p class="draft">' + (m.type === "technical" || !m.type ? "Draft for the teaching team to test. Screens are sketches, so button labels may differ slightly from what you see." : "Draft for the teaching team to review.") + '</p>' : "") +
       "</header>";
+    // A heading may end in {Phase 4}: who or what the section is for. Shown under the heading and in the contents list.
+    var used = {}, toc = [];
+    g.sections.forEach(function (s) {
+      if (!s.title) return;
+      var f = /^(.*?)\s*\{([^}]+)\}\s*$/.exec(s.title);
+      if (f) { s.title = f[1]; s.forWhat = f[2]; }
+      var id = s.title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "section";
+      while (used[id]) id += "-2";
+      used[id] = true; s.id = id; toc.push(s);
+    });
+    if (toc.length >= 3) {
+      html += '<nav class="g-toc" aria-label="In this guide"><p class="g-toc-h">In this guide</p><ul>' + toc.map(function (s) {
+        return '<li><a href="#' + s.id + '">' + inline(s.title) + "</a>" + (s.forWhat ? '<span class="g-toc-for">' + esc(s.forWhat) + "</span>" : "") + "</li>";
+      }).join("") + "</ul></nav>";
+    }
     var n = 0, steps = [];
     g.sections.forEach(function (s) {
-      if (s.title) html += '<h2 class="g-sec">' + inline(s.title) + "</h2>";
+      if (s.title) html += '<h2 class="g-sec" id="' + s.id + '">' + inline(s.title) + "</h2>" +
+        (s.forWhat ? '<p class="goes g-for"><span>For</span> ' + esc(s.forWhat) + "</p>" : "");
       if (s.intro.join("").trim()) html += '<div class="prose">' + paras(s.intro) + "</div>";
       if (s.steps.length) {
         html += '<section class="g-scrolly"><div class="g-screen" aria-hidden="true"></div><ol class="g-steps">';
@@ -203,6 +219,7 @@
     });
     html += '<footer class="g-foot"><p>Something wrong or confusing? Tell your TA, or post in your section’s channel, and we will fix it.</p><p><a href="./">All guides</a></p></footer>';
     main.innerHTML = html;
+    if (location.hash) { var target = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (target) target.scrollIntoView(); }
 
     // Keep each section's screen in step with the step in the middle of the window.
     Array.prototype.forEach.call(document.querySelectorAll(".g-scrolly"), function (sec) {
