@@ -141,7 +141,7 @@ url: github.com/Stanford-EarthSys115/earthsys115-w27-p03
 - file: 2-literature/ | updated 3 hours ago
 - file: AI_LOG.md | updated 3 hours ago
 
-At 5:00pm on the due date, the day before the work is presented in class, the teaching team saves a copy of the main branch. That copy is what gets graded and handed to the next group in class the next day. Anything you commit later does not count, and there are no extensions.
+At 5:00pm on the due date, the day before the work is presented in class, the teaching team saves a copy of the main branch. (Phases 2 and 4 are due at 8:00am on the morning they are presented: Tues Feb 16 and Tues Mar 2.) That copy is what gets graded and handed to the next group in class. Anything you commit later does not count, and there are no extensions.
 
 Commit as you go. Work that lives only on someone's laptop does not exist as far as the next group is concerned.
 
@@ -172,7 +172,7 @@ url: github.com/Stanford-EarthSys115/earthsys115-w27-p07/new/main/receipt-memos
 - area: Copy the headings from TEMPLATE.md in this folder and fill them in.
 - primary: Commit changes...
 
-Within 72 hours of receiving a project, your group writes a one-page receipt memo in the `receipt-memos` folder. Copy the headings from `TEMPLATE.md`: what you received, what is strong, what is missing or wrong, three handoff ratings, what you will do, and questions for the sending group.
+Within 72 hours of receiving a project (sooner for the first memo, due Fri Feb 12 at 5:00pm), your group writes a one-page receipt memo in the `receipt-memos` folder. Copy the headings from `TEMPLATE.md`: what you received, what is strong, what is missing or wrong, three handoff ratings, what you will do, and questions for the sending group.
 
 ## Phase 5: the story {Phase 5}
 
@@ -191,6 +191,6 @@ The template's `README.md` explains how to write the story, add charts and use t
 
 - Edit only the repository you currently hold, and commit straight to **main**.
 - Commit often, with messages a groupmate would understand.
-- What is on main at 5:00pm on the due date is graded and handed on.
+- What is on main at the deadline (5:00pm on the due date; 8:00am for Phases 2 and 4) is graded and handed on.
 - Keep the AI log up to date in every phase.
-- Leave a handoff note, and write your receipt memo within 72 hours.
+- Leave a handoff note, and write your receipt memo within 72 hours (the first by Fri Feb 12, 5:00pm).

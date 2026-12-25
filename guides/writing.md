@@ -2,7 +2,7 @@
 title: Write about your research so a reader gets the point
 dek: Work out what you want to say before you say it. Outline first, state what you found before what it means, and write the summary last.
 time: 15 minutes to read
-when: Lecture 9.1 (Tues Mar 2), Lecture 9.2 (Thurs Mar 4), and Phase 5: Story
+when: Lecture 9.2 (Thurs Mar 4) and Phase 5: Story
 status: draft
 type: research
 ---

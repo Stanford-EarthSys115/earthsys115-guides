@@ -2,7 +2,7 @@
 title: Present your work in three minutes
 dek: A short talk makes one point. Put the point in the title of your slide, show the one figure that supports it, and practice until it fits the time.
 time: 10 minutes to read
-when: Lecture 6.2 (Thurs Feb 11) and Lecture 9.2 (Thurs Mar 4) lightning talks, the gallery walks, and the story showcase (Thurs Mar 11)
+when: Lecture 6.2 (Thurs Feb 11) and Lecture 9.1 (Tues Mar 2) lightning talks, the gallery walks, and the story showcase (Thurs Mar 11)
 status: draft
 type: research
 ---
