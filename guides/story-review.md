@@ -66,6 +66,6 @@ The plan is not graded separately. It counts toward participation, and it tells 
 do: Work through the plan before the final deadline.
 - *area: 1. Rewrite the headline and dek around the point: done (Wed) // 2. Step 6: say what the new color means: done (Wed) // 3. Add the source for the 82 percent: Thursday
 
-You have from Tuesday afternoon until midnight on Friday March 12. Make the changes that affect the point first, so the story you show at the showcase on Thursday already has them. Use the showcase as a second round of review: note what visitors ask, and fix what you can on Friday.
+You have from Tuesday afternoon until 5:00pm on Friday March 12. Make the changes that affect the point first, so the story you show at the showcase on Thursday already has them. Use the showcase as a second round of review: note what visitors ask, and fix what you can on Friday.
 
 Check every number again after you revise, and update `METHODS.md` and `AI_LOG.md` if the revision changed a figure, a number or a claim.
