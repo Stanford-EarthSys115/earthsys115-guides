@@ -7,7 +7,7 @@ status: draft
 type: activity
 ---
 
-A complete draft of every story is online by 8:00am on Tuesday March 9. In class, you review another group's draft and receive a review of yours. You do not fix your story in class. Your group writes a short plan for revising it, due at 5:00pm that day, and then has until the final deadline, midnight on Friday March 12, to carry it out.
+A complete draft of every story is online by 8:00am on Tuesday March 9. In class, you review another group's draft and receive a review of yours. You do not fix your story in class. Your group writes a short plan for revising it, due at 5:00pm that day, and then has until the final deadline, 5:00pm on Friday March 12, to carry it out.
 
 ## Reviewing, in class {Tues Mar 9}
 
