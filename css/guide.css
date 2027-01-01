@@ -152,3 +152,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-si
   :root:not([data-theme="light"]) .marks img[src$="lab-mark.svg"] { content: url(../images/lab-mark-light.png); }
 }
 :root[data-theme="dark"] .marks img[src$="lab-mark.svg"] { content: url(../images/lab-mark-light.png); }
+
+/* A product logo inside a sketched screen (logo: consensus | Consensus) */
+.ui-logo { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 18px; margin: 0 0 10px; }
+.ui-logo img { width: 28px; height: 28px; display: block; }

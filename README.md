@@ -27,6 +27,7 @@ Then one line for each thing on the sketched screen, starting with `- `. Put `*`
 | Kind | Draws |
 |---|---|
 | `h` | A heading |
+| `logo: consensus \| Consensus` | A product logo (`images/consensus-mark.svg`) beside its name |
 | `text`, `small` | A line of text, normal or small |
 | `input: Label = value` | A labeled text box |
 | `area: line one // line two` | A larger text box |

@@ -107,6 +107,11 @@
     var cls = "ui ui-" + it.kind.replace(/[^a-z]/g, "x") + (it.hi ? " hi" : ""), x = it.text;
     switch (it.kind) {
       case "h": return '<p class="' + cls + '">' + inline(x) + "</p>";
+      // "logo: consensus | Consensus" shows images/consensus-mark.svg beside the name.
+      case "logo": {
+        var lg = x.split(" | "), key = lg[0].replace(/[^a-z0-9-]/g, "");
+        return '<p class="' + cls + '"><img src="images/' + key + '-mark.svg" alt="" width="28" height="28"><span>' + inline(lg[1] || "") + "</span></p>";
+      }
       case "text": return '<p class="' + cls + '">' + inline(x) + "</p>";
       case "small": return '<p class="' + cls + '">' + inline(x) + "</p>";
       case "input": {

@@ -166,7 +166,7 @@ A chat assistant asked for sources will sometimes give you papers that do not ex
 ::step
 do: Ask your research question in plain words.
 url: consensus.app
-- h: Consensus
+- logo: consensus | Consensus
 - *area: How much can clearing wildfire fuels reduce smoke exposure in California?
 - small: Results: papers with authors, year, journal and a link
 
