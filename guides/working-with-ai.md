@@ -2,7 +2,7 @@
 title: Work on your project with an AI assistant
 dek: Three ways to work, depending on how much code you want to write yourself, and what every way has in common: the work lands in the repository, it is checked, and your group can pick it up.
 time: 20 minutes to read
-when: Lecture 7.2 (Thurs Feb 18), and Phases 3 to 5 of the project
+when: Lecture 7.2 (Thurs Feb 18), and Phases 2 to 5 of the project
 status: draft
 type: technical
 logos: claude/openai
@@ -158,6 +158,23 @@ url: github.com/Stanford-EarthSys115/earthsys115-w27-p07/upload/main/4-analysis
 Download the result, save the code as a `.py` file, and upload both in GitHub (**Add file**, then **Upload files**) into the right folders.
 
 The chat is not recorded automatically, so the log entry matters more here. Paste in the prompts that produced the result, or a link to the chat if the app lets you share one with classmates, and say how you checked it.
+
+## Optional: find papers with Consensus {Phase 2}
+
+A chat assistant asked for sources will sometimes give you papers that do not exist. For the literature review, a search tool built on a database of real papers is safer. One free option is [Consensus](https://consensus.app), a search engine over peer-reviewed research. Using it is optional: [Google Scholar](https://scholar.google.com) and the library's search do the same job.
+
+::step
+do: Ask your research question in plain words.
+url: consensus.app
+- h: Consensus
+- *area: How much can clearing wildfire fuels reduce smoke exposure in California?
+- small: Results: papers with authors, year, journal and a link
+
+Type the question the way you would ask a person. Each result is a real paper with its authors, year, journal and a link. Use it for the two jobs of Phase 2: checking whether your question has already been answered, and finding the 10 to 20 sources your project builds on.
+
+- **Open every paper you plan to cite.** A summary on a results page is not the paper. Read at least the abstract and the part you are citing, and check that it says what you think it says.
+- **Follow the trail.** The most useful papers are often the ones a good result cites, or the ones that cite it.
+- **Log it.** Note in `AI_LOG.md` what you searched for, and which sources you opened and kept.
 
 ## Making figures {Phases 4 and 5}
 

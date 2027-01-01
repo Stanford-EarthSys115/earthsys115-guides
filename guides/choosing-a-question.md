@@ -55,7 +55,7 @@ Some answers are out of date in a year, when prices, technology or rules change.
 do: Ask whether someone else is bound to do it anyway.
 - *area: Is it the obvious next step? Partly: agencies map fire risk. // Is it bound to get done without us? Ranking by benefit per dollar, with smoke counted, is less common.
 
-If the question is the obvious next step that many groups are already racing to answer, your answer adds little: it would have arrived anyway. A question few people are asking, or one that brings together two things usually studied apart, is worth more. The literature review in Phase 2 checks this properly; for now, a quick search and your own judgment are enough.
+If the question is the obvious next step that many groups are already racing to answer, your answer adds little: it would have arrived anyway. A question few people are asking, or one that brings together two things usually studied apart, is worth more. The literature review in Phase 2 checks this properly; for now, a quick search and your own judgment are enough. (For that search, Google Scholar works, and so does [Consensus](guide.html?g=working-with-ai#optional-find-papers-with-consensus), which is free.)
 
 ## Second: does it interest you? {Homework 1-4, the midterm, Phase 1}
 
